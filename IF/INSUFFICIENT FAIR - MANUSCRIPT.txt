@@ -1,25 +1,25 @@
 PROLOGUE
 
-PAGE 1 — SPLASH
+PAGE 1 -- SPLASH
 
-PANEL 1 (full-page splash)
+PANEL 1
 
 The Manhattan skyline at dusk, that exact ten-minute window when the windows turn to fire. We are HIGH and far back. The city is gorgeous and totally indifferent. No people visible at this scale. Everything looks permanent.
 
-CAPTION (centered, no box, elegant serif — epigraph): "What would you do if you were stuck in one place and every day was exactly the same, and nothing that you did mattered?"
+CAPTION: "What would you do if you were stuck in one place and every day was exactly the same, and nothing that you did mattered?"
 
-CAPTION (smaller, beneath): — Phil Connors, Groundhog Day
+CAPTION: -- Phil Connors, Groundhog Day
 
 TITLE: INSUFFICIENT FAIR
 
 
-PAGE 2 (5 panels)
+PAGE 2
 
 PANEL 1
 
 SMASH CUT to underground. A subway turnstile, shot low and tight. A gloved-gray morning crowd churns past in motion-blur. One hand enters frame holding a worn yellow MetroCard.
 
-SFX (small): clatter clatter clatter
+SFX: clatter clatter clatter
 
 PANEL 2
 
@@ -31,7 +31,7 @@ PANEL 3
 
 Extreme close-up on the turnstile readout screen. Two words glow.
 
-CAPTION (on-screen readout): INSUFFICIENT FARE
+CAPTION (on-screen): INSUFFICIENT FARE
 
 PANEL 4
 
@@ -39,14 +39,14 @@ Pull WAY back. The hand's owner is gone, swallowed by the crowd; we never saw a 
 
 PANEL 5
 
-Cut to street level. The same anonymous river of New Yorkers rushing somewhere, anywhere, all of them late, none looking up. A single figure (we won't recognize him yet — JAMIE) stands dead still in the middle of the current, hands in pockets, the only motionless thing in frame.
+Cut to street level. The same anonymous river of New Yorkers rushing somewhere, anywhere, all of them late, none looking up. A single figure (we won't recognize him yet -- JAMIE) stands dead still in the middle of the current, hands in pockets, the only motionless thing in frame.
 
-CAPTION (Jamie, gray box): Everyone's going somewhere.
+CAPTION (Jamie): Everyone's going somewhere.
 
 
-CHAPTER 1 — "HEY JUDE (BEFORE THE NAH-NAHS)"
+CHAPTER 1 -- "HEY JUDE (BEFORE THE NAH-NAHS)"
 
-PAGE 3 (5 panels)
+PAGE 3
 
 PANEL 1
 
@@ -74,12 +74,12 @@ CAPTION: I don't like him. Only because I wish I was him.
 
 PANEL 5
 
-Back on Jamie. He catches his own reflection warped across the cascade of liquor bottles behind the bar — fragmented, ugly, multiplied.
+Back on Jamie. He catches his own reflection warped across the cascade of liquor bottles behind the bar -- fragmented, ugly, multiplied.
 
 CAPTION: Unlike the whiskey I just drank, I'm unfit for public consumption.
 
 
-PAGE 4 (5 panels)
+PAGE 4
 
 PANEL 1
 
@@ -105,20 +105,20 @@ PANEL 4
 
 Commotion at the door. Flashbulbs, a ripple through the crowd. Jamie turns mid-sip and chokes slightly.
 
-SFX: kaff—
+SFX: kaff--
 
 PANEL 5
 
-The cause: a small entourage sweeping in around a recognizable older actor (ROBERT DE NIRO — render in iconic three-quarter silhouette, not caricature). The gorgeous young HOST (REAGAN, too-wide smile) rushes to greet him.
+The cause: a small entourage sweeping in around a recognizable older actor (ROBERT DE NIRO -- render in iconic three-quarter silhouette, not caricature). The gorgeous young HOST (REAGAN, too-wide smile) rushes to greet him.
 
 CAPTION: Tribeca Film Festival.
 
 
-PAGE 5 (5 panels)
+PAGE 5
 
 PANEL 1
 
-The seat directly beside Jamie is taken by ZELDA — impossibly elegant, money and posture, long limbs on the wooden stool. Jamie shrinks.
+The seat directly beside Jamie is taken by ZELDA -- impossibly elegant, money and posture, long limbs on the wooden stool. Jamie shrinks.
 
 CAPTION: This restaurant is a cruel carrot-farmer. And I'm the dirt.
 
@@ -148,22 +148,22 @@ PANEL 5
 
 Beat. Having nothing, Jamie follows the worst possible instinct. Close on his earnest, doomed face.
 
-JAMIE: I'm thinking about growing my hair out. Like Kurt Russell in Overboard. Not a mullet, but kind of—
+JAMIE: I'm thinking about growing my hair out. Like Kurt Russell in Overboard. Not a mullet, but kind of--
 
 
-PAGE 6 (4 panels)
+PAGE 6
 
 PANEL 1
 
 Wider. Zelda's face going politely dead as Jamie monologues, hands gesturing. Behind them the crowd stays warm, golden, oblivious.
 
-JAMIE: —big in the front AND the sides. I'm thirty-six, no money. Might as well get the most out of whatever commodity I've got.
+JAMIE: --big in the front AND the sides. I'm thirty-six, no money. Might as well get the most out of whatever commodity I've got.
 
 PANEL 2
 
 Zelda opens her mouth to respond.
 
-ZELDA: That sounds—
+ZELDA: That sounds--
 
 PANEL 3
 
@@ -176,18 +176,18 @@ Small black panel. White lettering only.
 SFX: BANG BANG BANG
 
 
-PAGE 7 — SPLASH (PAGE-TURN REVEAL)
+PAGE 7 -- SPLASH
 
-PANEL 1 (full-page splash)
+PANEL 1
 
-CHAOS. The golden brasserie shattering in one horrible instant. A GUNMAN (read purely as threat — face obscured by motion, gun raised) strides into the room. Tables flipping, wine arcing, beautiful people transforming into a panic tsunami of bodies and open mouths. De Niro's table scattering. The host frozen. Lower frame, small: JAMIE, alone, the only still point, held in place by terror.
+CHAOS. The golden brasserie shattering in one horrible instant. A GUNMAN (read purely as threat -- face obscured by motion, gun raised) strides into the room. Tables flipping, wine arcing, beautiful people transforming into a panic tsunami of bodies and open mouths. De Niro's table scattering. The host frozen. Lower frame, small: JAMIE, alone, the only still point, held in place by terror.
 
-SFX (scattered, ragged): BANG • CRASH • SKREEE
+SFX: BANG • CRASH • SKREEE
 
 CAPTION: HOLY SHIT. This is happening.
 
 
-PAGE 8 (6 panels — staccato)
+PAGE 8
 
 PANEL 1
 
@@ -222,11 +222,11 @@ CAPTION: This is my moment.
 CAPTION: That is the last thought I have.
 
 
-PAGE 9 (5 panels — kinetic)
+PAGE 9
 
 PANEL 1
 
-Wide motion. Jamie CHARGES. Six feet of distance drawn as if it's a mile — speed lines, body lunging, awkward and desperate.
+Wide motion. Jamie CHARGES. Six feet of distance drawn as if it's a mile -- speed lines, body lunging, awkward and desperate.
 
 PANEL 2
 
@@ -249,7 +249,7 @@ PANEL 5
 A shove. Jamie staggers back. The recovering Gunman levels the gun directly in Jamie's face, point blank. Tight two-shot, the gun between them.
 
 
-PAGE 10 (4 panels)
+PAGE 10
 
 PANEL 1
 
@@ -272,7 +272,7 @@ Black panel, white text. Echo of Page 6, Panel 4.
 SFX: BANG
 
 
-PAGE 11 (3 panels)
+PAGE 11
 
 PANEL 1
 
@@ -297,7 +297,7 @@ Close, low. Jamie's hand opens. The gun drops to the floor. He sinks to his knee
 CAPTION: I shot him in the face. Spilled his brains all over the bar.
 
 
-PAGE 12 (5 panels)
+PAGE 12
 
 PANEL 1
 
@@ -309,7 +309,7 @@ PANEL 2
 
 Jamie's eyes open from floor level. Shadows hover. Strobing red-and-blue light bars across everything. Boots. Walkie-talkie crackle.
 
-SFX: —suspect down— —kssht—
+SFX: --suspect down-- --kssht--
 
 PANEL 3
 
@@ -324,18 +324,18 @@ PANEL 5
 The turn beat. Jamie's downturned face. Behind him, out of focus, the survivors are rising to their feet.
 
 
-PAGE 13 — SPLASH (PAGE-TURN REVEAL)
+PAGE 13 -- SPLASH
 
-PANEL 1 (full-page splash)
+PANEL 1
 
-APPLAUSE. The wrecked, blood-flecked golden room. Survivors on their feet, crying, clapping, some reaching toward Jamie as the cops march him out. Faces lit with adoration and shock. Jamie, in handcuffs, head down, dwarfed — the most confused man alive. Triumph and crime collapsed into one impossible image.
+APPLAUSE. The wrecked, blood-flecked golden room. Survivors on their feet, crying, clapping, some reaching toward Jamie as the cops march him out. Faces lit with adoration and shock. Jamie, in handcuffs, head down, dwarfed -- the most confused man alive. Triumph and crime collapsed into one impossible image.
 
-SFX (rising): clap clap clap clap CLAP
+SFX: clap clap clap clap CLAP
 
 CAPTION: A surge rides up my spine. If this feeling were a drug, it'd make heroin look like baby aspirin.
 
 
-PAGE 14 (5 panels)
+PAGE 14
 
 PANEL 1
 
@@ -370,15 +370,15 @@ OFFICER (off-panel): Well, Jamie… looks like you're a real hero.
 CAPTION: …
 
 
-CHAPTER 2 — "FIVE STAGES"
+CHAPTER 2 -- "FIVE STAGES"
 
-PAGE 15 (5 panels)
+PAGE 15
 
 PANEL 1
 
 A glass corner office, twenty-five floors above midtown. Late-afternoon spring light, gold and clean. DEAN MILLER (27, Black, athletic, beautiful in an expensive suit, jacket off) stands at the window, hands in pockets, looking down at the rush-hour ant-stream. He looks, improbably, at peace.
 
-CAPTION (Dean, gold box): Twenty-five floors up, you can feel the whole city straining to be somewhere else.
+CAPTION (Dean): Twenty-five floors up, you can feel the whole city straining to be somewhere else.
 
 PANEL 2
 
@@ -402,10 +402,10 @@ PANEL 5
 
 Dean pulls out his phone, thumbs a text. We see the screen.
 
-CAPTION (on-screen text): Drinks when you're out of work?
+CAPTION (on-screen): Drinks when you're out of work?
 
 
-PAGE 16 (6 panels — Kübler-Ross montage)
+PAGE 16
 
 PANEL 1
 
@@ -445,12 +445,12 @@ CAPTION (Dean, flashback): Then anger. Business associates caught the shitstorm.
 
 PANEL 6
 
-BARGAINING. Dean alone, looking at a framed photo shelf — his late mother, and beside it an older woman who resembles him: BRITTANY.
+BARGAINING. Dean alone, looking at a framed photo shelf -- his late mother, and beside it an older woman who resembles him: BRITTANY.
 
 CAPTION (Dean, flashback): Then bargaining.
 
 
-PAGE 17 (4 panels)
+PAGE 17
 
 PANEL 1
 
@@ -479,13 +479,13 @@ CAPTION (Dean): No Jeter farewell tour. A gun in the mouth, and it's over.
 CAPTION (Dean): Which meant I needed a gun.
 
 
-PAGE 18 (5 panels)
+PAGE 18
 
 PANEL 1
 
 A filthy studio apartment across the Metro North tracks in Stamford. CHRIS HEYWARD (late 20s, fat, balding, sad ironic mustache, eyelids at half-mast on ludes) sits on a sagging couch. Dean stands, immaculate and out of place. A train rumbles past the window.
 
-SFX (window): RRRRMMMM
+SFX: RRRRMMMM
 
 HEYWARD (slurred): …snub-nose's your wheel gun… or the Glock, fifteen in the clip…
 
@@ -514,7 +514,7 @@ DEAN (flat): I'm good.
 CAPTION (Dean): No way this guy had "chicks" coming over.
 
 
-PAGE 19 (5 panels — the failed suicide)
+PAGE 19
 
 PANEL 1
 
@@ -545,7 +545,7 @@ Dean lowers the gun. He's shaking. Defeated by his own survival.
 CAPTION (Dean): If it didn't happen in that first instant, I knew I didn't have it in me.
 
 
-PAGE 20 (5 panels — Amsterdam)
+PAGE 20
 
 PANEL 1
 
@@ -578,9 +578,9 @@ Wide. The needle in. Dean's eyes go soft.
 CAPTION (Dean): And I was flying.
 
 
-PAGE 21 — SPLASH
+PAGE 21 -- SPLASH
 
-PANEL 1 (full-page splash)
+PANEL 1
 
 Dean ALONE in the enormous, beautiful, empty suite, sunk into a white couch, melting, the whole room going gold and weightless and warm around him, the city lights of Amsterdam smeared beyond the glass. The most peace he's ever felt, and the loneliest image in the book.
 
@@ -588,10 +588,10 @@ CAPTION (Dean): Opiates in my blood, endorphins firing at will. I felt two thing
 
 CAPTION (Dean): One: amazing.
 
-CAPTION (Dean, larger — the turn): Two, and more important: I didn't want to die.
+CAPTION (Dean): Two, and more important: I didn't want to die.
 
 
-PAGE 22 (4 panels)
+PAGE 22
 
 PANEL 1
 
@@ -620,9 +620,9 @@ Close. Dean's reflection in the airplane window, a thin smile.
 CAPTION (Dean): This is the day I get on the road to salvation.
 
 
-CHAPTER 3 — "KEEP THE RING"
+CHAPTER 3 -- "KEEP THE RING"
 
-PAGE 23 (5 panels)
+PAGE 23
 
 PANEL 1
 
@@ -651,7 +651,7 @@ She straightens and strides on with the same moxie. Dean, half a block back, has
 CAPTION (Dean): Her little moment of appreciation flat-lined my momentum.
 
 
-PAGE 24 (5 panels)
+PAGE 24
 
 PANEL 1
 
@@ -671,15 +671,15 @@ PANEL 3
 
 Dean, sincere, gesturing toward the flowers behind them.
 
-DEAN: Je suis très impressionné comment vous avez arrêté de sentir ces fleurs—
+DEAN: Je suis très impressionné comment vous avez arrêté de sentir ces fleurs--
 
 PANEL 4
 
 Her face curdling. Not fear. Anger.
 
-WOMAN: Qu'est-ce que— vous me suivez?!
+WOMAN: Qu'est-ce que-- vous me suivez?!
 
-DEAN: Non, je—
+DEAN: Non, je--
 
 PANEL 5
 
@@ -690,7 +690,7 @@ WOMAN: Se perdre, FLUAGE!
 CAPTION (Dean): My noble intention did not translate.
 
 
-PAGE 25 (5 panels)
+PAGE 25
 
 PANEL 1
 
@@ -725,7 +725,7 @@ Close on Dean watching her, a flicker of pure want and grief.
 CAPTION (Dean): I want to put this all off.
 
 
-PAGE 26 (6 panels)
+PAGE 26
 
 PANEL 1
 
@@ -747,7 +747,7 @@ PANEL 3
 
 Dean at the bar, back turned, steeling himself.
 
-DEAN: So—
+DEAN: So--
 
 CRYSTAL (off): Let me go first.
 
@@ -770,7 +770,7 @@ Close on Dean. The words out before he can stop them.
 DEAN: Yeah, well. I'm fucking dying.
 
 
-PAGE 27 (6 panels)
+PAGE 27
 
 PANEL 1
 
@@ -815,7 +815,7 @@ CRYSTAL: A few months ago?! You knew you were dying and you're just telling me n
 DEAN: When did you start fucking somebody else that you're just telling me now?
 
 
-PAGE 28 (6 panels)
+PAGE 28
 
 PANEL 1
 
@@ -858,7 +858,7 @@ Close on Crystal. The worst, most human thing.
 CRYSTAL: I think I'm in love with him. I'm in love with both of you. But we can figure this out. You can't die.
 
 
-PAGE 29 (5 panels)
+PAGE 29
 
 PANEL 1
 
@@ -866,7 +866,7 @@ Dean, almost amused, terrible.
 
 DEAN: Nope. That looks like the one thing I can do.
 
-DEAN: And you, you get sympathy and an easy out. How many indecisive fiancées have hoped for—
+DEAN: And you, you get sympathy and an easy out. How many indecisive fiancées have hoped for--
 
 PANEL 2
 
@@ -893,7 +893,7 @@ Dean walking up the Scratcher steps into the white rectangle of street light, le
 CAPTION (Dean): I walk out on a high note.
 
 
-PAGE 30 (5 panels)
+PAGE 30
 
 PANEL 1
 
@@ -917,7 +917,7 @@ PANEL 4
 
 Interior. Dean grabs a vodka bottle off the wet bar, takes a giant swig. The burn feels good.
 
-DEAN: FUCK. FUCK. Motherfucker—
+DEAN: FUCK. FUCK. Motherfucker--
 
 PANEL 5
 
@@ -926,7 +926,7 @@ Dean, fist cocked toward a framed photo on the Philippe Starck shelf, but he STO
 CAPTION (Dean): I'm ready to destroy this whole place.
 
 
-PAGE 31 (5 panels)
+PAGE 31
 
 PANEL 1
 
@@ -938,7 +938,7 @@ PANEL 2
 
 Phone ringing. Dean rises, pacing, drifting to the bookshelf. He picks up the framed Hamptons photo, him and Crystal last summer, the weekend after he proposed.
 
-SFX (phone, small): brrr… brrr…
+SFX: brrr… brrr…
 
 PANEL 3
 
@@ -957,7 +957,7 @@ PANEL 5
 Dean hits END instead of leaving a message. Slumps.
 
 
-PAGE 32 (5 panels)
+PAGE 32
 
 PANEL 1
 
@@ -977,7 +977,7 @@ PANEL 3
 
 Crystal takes a step in.
 
-CRYSTAL: Dean—
+CRYSTAL: Dean--
 
 DEAN: Not for good. For now.
 
@@ -985,7 +985,7 @@ PANEL 4
 
 Crystal in the doorway.
 
-CRYSTAL: Fine. Just— promise me you won't do anythi—
+CRYSTAL: Fine. Just-- promise me you won't do anythi--
 
 DEAN: I promise.
 
@@ -995,12 +995,12 @@ Wide. The door closing, Crystal gone, Dean alone in the wrecked-meaning room. Th
 
 CAPTION (Dean): Crystal leaves.
 
-CAPTION (Dean, final beat — page-turn dread): I pick up my phone and text my dealer.
+CAPTION (Dean): I pick up my phone and text my dealer.
 
 
-CHAPTER 4 — "THIS MUST BE THE PLACE"
+CHAPTER 4 -- "THIS MUST BE THE PLACE"
 
-PAGE 33 (5 panels)
+PAGE 33
 
 PANEL 1
 
@@ -1035,13 +1035,13 @@ Close on Jamie exhaling smoke, eyes flicking to a glowing TV across the room.
 CAPTION (Jamie): For the past week, my story hogged the country's attention.
 
 
-PAGE 34 (5 panels — the news intercut)
+PAGE 34
 
 PANEL 1
 
-The TV screen framed as its own panel: a NEWS ANCHOR and a glossy photo of DEAN MILLER, alive, beautiful, in a suit. Chyron: TRIBECA RESTAURANT SHOOTING — GUNMAN IDENTIFIED.
+The TV screen framed as its own panel: a NEWS ANCHOR and a glossy photo of DEAN MILLER, alive, beautiful, in a suit. Chyron: TRIBECA RESTAURANT SHOOTING -- GUNMAN IDENTIFIED.
 
-CAPTION (TV, square broadcast box): His name was Dean Miller. Twenty-seven. Principal of a private investment firm.
+CAPTION (TV): His name was Dean Miller. Twenty-seven. Principal of a private investment firm.
 
 PANEL 2
 
@@ -1059,7 +1059,7 @@ PANEL 4
 
 The screen: CRYSTAL at a podium, composed, devastatingly poised, a striking brunette. First time the reader sees her in public/media mode.
 
-CAPTION (TV — Crystal): We were to be married in the fall.
+CAPTION (TV): We were to be married in the fall.
 
 PANEL 5
 
@@ -1068,7 +1068,7 @@ Jamie clicks the TV off. The room dark but for the window's sodium glow.
 CAPTION (Jamie): The final story of Dean Miller.
 
 
-PAGE 35 (6 panels — the night-of flashback)
+PAGE 35
 
 PANEL 1
 
@@ -1096,7 +1096,7 @@ Pre-dawn street. Jamie walking up West Broadway alone at dawn, the bag of clothe
 
 CAPTION (Jamie, flashback): I was protecting myself. I thought I was going to die.
 
-CAPTION (Jamie, smaller, ragged): I was protecting myself. I thought I was going to die.
+CAPTION (Jamie): I was protecting myself. I thought I was going to die.
 
 PANEL 5
 
@@ -1111,7 +1111,7 @@ Jamie collapsing onto his bed, a valium bottle on the nightstand.
 CAPTION (Jamie, flashback): There was Valium in the cabinet. For exactly this moment.
 
 
-PAGE 36 (5 panels — the media scrum)
+PAGE 36
 
 PANEL 1
 
@@ -1146,7 +1146,7 @@ Jamie retreating inside, slamming the door, sliding down it.
 CAPTION (Jamie): Instant fame. Splashed across TV and the internet as a national hero.
 
 
-PAGES 37–38 — DOUBLE-PAGE SPREAD (the internet swarm)
+PAGES 37–38 -- DOUBLE-PAGE SPREAD
 
 SPREAD
 
@@ -1162,9 +1162,9 @@ scattered swarm voices:
 "Murderer."
 "Hero."
 
-CAPTION (Jamie, calm lower corner): Gun nuts. Anti-gun. Racists thrilled. Marriage proposals. Death wishes. The usual shit-show, this time starring me.
+CAPTION (Jamie): Gun nuts. Anti-gun. Racists thrilled. Marriage proposals. Death wishes. The usual shit-show, this time starring me.
 
-INSET PANEL (lower right, clear and small — an island of grace in the swarm)
+INSET PANEL
 
 A simpler bubble: an ordinary survivor and their family at a sunny window.
 
@@ -1173,7 +1173,7 @@ CAPTION (Jamie): A few stories had nothing to do with me. People who were there 
 CAPTION (Jamie): For how short, volatile, and occasionally decent life can be.
 
 
-PAGE 39 (5 panels)
+PAGE 39
 
 PANEL 1
 
@@ -1185,13 +1185,13 @@ PANEL 2
 
 The phone screen. Among reporter texts, one from LANA.
 
-CAPTION (on-screen, LANA): sorry i didnt get back just saw ur msg glad ur ok but nothings different
+CAPTION (on-screen): sorry i didnt get back just saw ur msg glad ur ok but nothings different
 
 PANEL 3
 
 Jamie typing, deleting. A small grid of half-started, deleted replies.
 
-CAPTION (on-screen drafts): "can we please—" / "i don't see why—" / "i hope you find—"
+CAPTION (on-screen): "can we please--" / "i don't see why--" / "i hope you find--"
 
 PANEL 4
 
@@ -1206,7 +1206,7 @@ Close on Jamie's face, a dangerous flicker of hope.
 CAPTION (Jamie): Opportunity rained down like I was a coke dealer on Golden Globes night.
 
 
-PAGE 40 (5 panels — the fame montage)
+PAGE 40
 
 PANEL 1
 
@@ -1231,7 +1231,7 @@ Slow it down. Back to grimy reality. Jamie alone in his apartment, the offers go
 CAPTION (Jamie): Two weeks out.
 
 
-PAGE 41 (4 panels)
+PAGE 41
 
 PANEL 1
 
@@ -1258,7 +1258,7 @@ Jamie pulling on a jacket, heading for the door.
 CAPTION (Jamie): Time to reconnect with my mom.
 
 
-PAGE 42 (5 panels — the subway / the bike)
+PAGE 42
 
 PANEL 1
 
@@ -1291,7 +1291,7 @@ Flashback. Young Jamie zipping in a wide circle, face loose, grinning, free.
 CAPTION (Jamie): It wasn't the freedom.
 
 
-PAGE 43 (5 panels — the mother)
+PAGE 43
 
 PANEL 1
 
@@ -1332,7 +1332,7 @@ MOTHER: You got any money for me?
 CAPTION (Jamie): Here we go.
 
 
-PAGE 44 (5 panels)
+PAGE 44
 
 PANEL 1
 
@@ -1352,7 +1352,7 @@ PANEL 3
 
 Two-shot.
 
-JAMIE: I know Dad was an asshole—
+JAMIE: I know Dad was an asshole--
 
 MOTHER: He was a sick, manic-depressive fuck who only cared about one person. And you're the same thing.
 
@@ -1373,9 +1373,9 @@ MOTHER: That's right, get the fuck out of here and don't ever come back!
 CAPTION (Jamie): She'd rather blame everyone than problem-solve.
 
 
-CHAPTER 5 — "PEE-PANTS OVATION"
+CHAPTER 5 -- "PEE-PANTS OVATION"
 
-PAGE 45 (5 panels)
+PAGE 45
 
 PANEL 1
 
@@ -1401,7 +1401,7 @@ PANEL 4
 
 The train grinds to a halt between stations. An overhead speaker crackles.
 
-SFX (PA, garbled): —momentarily delayed—
+SFX: --momentarily delayed--
 
 CAPTION (Jamie): Defcon 3.
 
@@ -1412,7 +1412,7 @@ Jamie, sweating, thighs clenched, eyeing a CUNY All-Stars subway poster with env
 CAPTION (Jamie): I should've tried harder in college.
 
 
-PAGE 46 (5 panels)
+PAGE 46
 
 PANEL 1
 
@@ -1430,7 +1430,7 @@ PANEL 3
 
 Jamie BLOWS through the door of Balthazar, wild-eyed, shouting at the host as he barrels past toward the back.
 
-JAMIE: I'm-gonna-have-a-drink-at-the-bar—
+JAMIE: I'm-gonna-have-a-drink-at-the-bar--
 
 PANEL 4
 
@@ -1445,7 +1445,7 @@ Close, the betrayal. Jamie looking down: a sizable dark stain trailing across hi
 CAPTION (Jamie): An inauspicious return to a place of former glory.
 
 
-PAGE 47 (5 panels)
+PAGE 47
 
 PANEL 1
 
@@ -1480,7 +1480,7 @@ CAPTION (Jamie): Wow. I am a jackass.
 CAPTION (Jamie): Retreat be damned. I need to get drunk. Fast.
 
 
-PAGE 48 (5 panels — Reagan)
+PAGE 48
 
 PANEL 1
 
@@ -1506,7 +1506,7 @@ Jamie gesturing to the empty stool.
 
 JAMIE: Sit down, let's have a drink.
 
-REAGAN (taking the stool): I'm just picking up my check. I don't really drink here—
+REAGAN (taking the stool): I'm just picking up my check. I don't really drink here--
 
 PANEL 4
 
@@ -1529,7 +1529,7 @@ REAGAN: My liberal parents' idea of a joke.
 JAMIE: I think my existence was my parents' idea of a joke.
 
 
-PAGE 49 (5 panels)
+PAGE 49
 
 PANEL 1
 
@@ -1572,7 +1572,7 @@ A cab. Jamie leaning in for a kiss, hitting a bump, lips knocked off-target, the
 CAPTION (Jamie): This feels unbelievable.
 
 
-PAGE 50 (5 panels — the apartment / the failure begins)
+PAGE 50
 
 PANEL 1
 
@@ -1609,7 +1609,7 @@ The two lying side by side, not touching, the heat gone cold. Reagan turned away
 CAPTION (Jamie): I feel her disappointment.
 
 
-PAGE 51 (5 panels — morning after)
+PAGE 51
 
 PANEL 1
 
@@ -1654,9 +1654,9 @@ The gut-punch close. The door shut. Jamie alone, sinking onto the couch, head in
 CAPTION (Jamie): Why is this bothering me so much?
 
 
-CHAPTER 6 — "FOR ONCE IN MY LIFE"
+CHAPTER 6 -- "FOR ONCE IN MY LIFE"
 
-PAGE 52 (5 panels)
+PAGE 52
 
 PANEL 1
 
@@ -1689,7 +1689,7 @@ Close. Dean alone in the big empty room, the glamour suddenly feeling hollow.
 CAPTION (Dean): Crystal loved this.
 
 
-PAGE 53 (5 panels — FLASHBACK: meeting Crystal / the mirror gag)
+PAGE 53
 
 PANEL 1
 
@@ -1699,15 +1699,15 @@ CAPTION (Dean, flashback): Caught a case of the "fuck-its" on my way to dinner.
 
 PANEL 2
 
-Flashback. Dean notices another sharply-dressed figure approaching — "the only other Black man in the place." Neither hesitates. A doomed dick-measuring approach.
+Flashback. Dean notices another sharply-dressed figure approaching -- "the only other Black man in the place." Neither hesitates. A doomed dick-measuring approach.
 
-CAPTION (Dean, flashback): Determined to avoid the inevitable contest, I kept my eyes averted. Tried to sidestep him left, then right—
+CAPTION (Dean, flashback): Determined to avoid the inevitable contest, I kept my eyes averted. Tried to sidestep him left, then right--
 
 PANEL 3
 
 Flashback. Dean throws up his hands, loud.
 
-DEAN: Yo — what are we dancing here?
+DEAN: Yo -- what are we dancing here?
 
 PANEL 4
 
@@ -1724,7 +1724,7 @@ CRYSTAL: Don't worry. It's happened to like three other people. Yours was the mo
 CAPTION (Dean, flashback): The first time she saved me from me.
 
 
-PAGE 54 (6 panels — courtship, condensed)
+PAGE 54
 
 PANEL 1
 
@@ -1762,10 +1762,10 @@ PANEL 6
 
 Flashback. Dean, next evening, holding a tiny 4x4 card pulled from his mail, handwriting visible.
 
-CAPTION (handwritten card): Dean — sorry for running out.
+CAPTION (handwritten): Dean -- sorry for running out.
 
 
-PAGE 55 (4 panels — the rom-com montage / Instagram life)
+PAGE 55
 
 PANEL 1
 
@@ -1788,7 +1788,7 @@ The reveal of the artifice. The same stoop image, but framed inside a phone scre
 CAPTION (Dean, flashback): I had no clue what I was doing.
 
 
-PAGE 56 (5 panels — the coke paranoia spiral)
+PAGE 56
 
 PANEL 1
 
@@ -1821,13 +1821,13 @@ Dean's eyes welling. He picks up the phone again.
 CAPTION (Dean): When I turn sentimental, I think of Brittany.
 
 
-PAGE 57 (4 panels)
+PAGE 57
 
 PANEL 1
 
 Dean pacing, phone to ear, tears coming now but feeling like relief.
 
-SFX (phone): brrr… brrr…
+SFX: brrr… brrr…
 
 CAPTION (Dean): Each ring fills my eyes. By the voicemail, my vision's a kaleidoscope.
 
@@ -1850,7 +1850,7 @@ Flashback wash. 13-year-old Dean snooping in his father's pear-wood desk, pullin
 CAPTION (Dean, flashback): I was thirteen.
 
 
-PAGE 58 (5 panels — the New Yorker story)
+PAGE 58
 
 PANEL 1
 
@@ -1885,7 +1885,7 @@ Flashback. 13-year-old Dean lowering the pages, something breaking quietly behin
 CAPTION (Dean): I was his first-born son.
 
 
-PAGE 59 (4 panels)
+PAGE 59
 
 PANEL 1
 
@@ -1907,12 +1907,12 @@ PANEL 4
 
 Close, the second failed suicide. Dean, gun barrel in his mouth again, eyes shut, shaking.
 
-CAPTION (Dean, interior shout, jagged lettering): END THIS, YOU FUCKING PUSSY.
+CAPTION (Dean): END THIS, YOU FUCKING PUSSY.
 
-CAPTION (Dean, small): I can't.
+CAPTION (Dean): I can't.
 
 
-PAGE 60 (3 panels)
+PAGE 60
 
 PANEL 1
 
@@ -1933,9 +1933,9 @@ Final beat. Dean stepping out the townhouse door into the dark street.
 CAPTION (Dean): I need to be amongst the living. Or amongst the dead.
 
 
-CHAPTER 7 — "SIC TRANSIT GLORIA"
+CHAPTER 7 -- "SIC TRANSIT GLORIA"
 
-PAGE 61 (5 panels)
+PAGE 61
 
 PANEL 1
 
@@ -1970,7 +1970,7 @@ Jamie catches his reflection in the now-spotless mirror. A flicker of resolve.
 CAPTION (Jamie): Time to get you straightened up, buddy.
 
 
-PAGE 62 (5 panels — Lana flashback)
+PAGE 62
 
 PANEL 1
 
@@ -2006,10 +2006,10 @@ PANEL 5
 
 Flashback. Jamie, still seated, thumbing a clever text, then his face FALLING at the reply on screen.
 
-CAPTION (on-screen reply): i think you have the wrong number.
+CAPTION (on-screen): i think you have the wrong number.
 
 
-PAGE 63 (4 panels)
+PAGE 63
 
 PANEL 1
 
@@ -2034,7 +2034,7 @@ Jamie freshly showered, in clean jeans and a t-shirt, mixing a screwdriver, head
 CAPTION (Jamie): Disgusted, dwelling in the past. Get back to work.
 
 
-PAGE 64 (5 panels — barbershop)
+PAGE 64
 
 PANEL 1
 
@@ -2073,7 +2073,7 @@ Flashback. Morning. Jamie peering into her abandoned "laundry bag": a bulbless d
 CAPTION (Jamie, flashback): She wasn't doing laundry.
 
 
-PAGE 65 (5 panels — Bloomingdale's / Lucas)
+PAGE 65
 
 PANEL 1
 
@@ -2108,7 +2108,7 @@ Jamie at the register, handing over a card, surrounded by bags, looking, for onc
 CAPTION (Jamie): I like this guy.
 
 
-PAGE 66 (5 panels — International Bar)
+PAGE 66
 
 PANEL 1
 
@@ -2153,7 +2153,7 @@ JAMIE: Give these guys whatever they want while I'm here.
 CAPTION (Jamie): I forgot what it's like to have worth, toward others. So I take advantage.
 
 
-PAGE 67 (5 panels)
+PAGE 67
 
 PANEL 1
 
@@ -2200,7 +2200,7 @@ JAMIE: Not in the least. Who knew shooting someone in the face wouldn't have the
 DRU: Alright. We'll change that. I'm working tonight, Boom Boom Room. Swing by, I'll hook you up.
 
 
-PAGE 68 (4 panels — transition to Meatpacking)
+PAGE 68
 
 PANEL 1
 
@@ -2227,7 +2227,7 @@ Jamie in one of Lucas's new suits, brown-bagging a tallboy in the back of a cab,
 CAPTION (Jamie): The first beer got me in the shower.
 
 
-PAGE 69 (5 panels — Boom Boom Room arrival)
+PAGE 69
 
 PANEL 1
 
@@ -2264,7 +2264,7 @@ JAMIE: Who am I gonna bring? I have no friends.
 DRU: Damn. You're sad. That's cool, I'll introduce you around.
 
 
-PAGE 70 (5 panels — inside the club)
+PAGE 70
 
 PANEL 1
 
@@ -2297,7 +2297,7 @@ A few feet away, three sharp, intimidating women: one in a fur vest (SERA), one 
 CAPTION (Jamie): Factoring my drunken bell curve, I deem them approachable.
 
 
-PAGE 71 (5 panels — the "Daisy" humiliation)
+PAGE 71
 
 PANEL 1
 
@@ -2331,7 +2331,7 @@ The third woman, dryly. The group begins shifting to close Jamie out.
 
 THIRD WOMAN: You know. Living the dream.
 
-JAMIE: I'm in auto parts. One store in Bay Ridge, third largest in the area. Looking to expand. Flushing, maybe Ozone Park—
+JAMIE: I'm in auto parts. One store in Bay Ridge, third largest in the area. Looking to expand. Flushing, maybe Ozone Park--
 
 PANEL 5
 
@@ -2342,13 +2342,13 @@ JAMIE: What you guys need is a Daisy. You can't all be Jordan Baker. There has t
 CAPTION (Jamie): Ugh. Who am I right now?
 
 
-PAGE 72 (5 panels — the DiCaprio table)
+PAGE 72
 
 PANEL 1
 
 Jamie searching for Dru to flee when a STRANGER taps his shoulder, grinning, gesturing to a corner banquette of four guys. He's specifically pointing at LEONARDO DiCAPRIO (render iconically, three-quarter).
 
-STRANGER: Hey hey, how's it going?! Pretty cool what you pulled off at Balthazar. My friend wanted to say hi—
+STRANGER: Hey hey, how's it going?! Pretty cool what you pulled off at Balthazar. My friend wanted to say hi--
 
 PANEL 2
 
@@ -2360,13 +2360,13 @@ PANEL 3
 
 Jamie in the banquette, animated, finding solid ground on New York sports. The men around him remember it clearly, nodding, into it.
 
-JAMIE: The disappearance of John Starks in the '94 Finals! Charles Smith can't dunk, Carlos Beltran can't swing—
+JAMIE: The disappearance of John Starks in the '94 Finals! Charles Smith can't dunk, Carlos Beltran can't swing--
 
 PANEL 4
 
 The over-reach. Coked, manic, Jamie not knowing when to stop.
 
-JAMIE: You know what we should do? Grab a ton of coke, hit your suite, fill it with models. Call Clooney, challenge his old crew to five-on-five. We'll smoke those geriatrics—
+JAMIE: You know what we should do? Grab a ton of coke, hit your suite, fill it with models. Call Clooney, challenge his old crew to five-on-five. We'll smoke those geriatrics--
 
 PANEL 5
 
@@ -2375,7 +2375,7 @@ A silent, communal refusal of eye contact from the table. Jamie withering.
 JAMIE: …Or not. Or not. I get it. Anyway, thanks for the drinks. Go New York. Go New York, go.
 
 
-PAGE 73 (5 panels — exit)
+PAGE 73
 
 PANEL 1
 
@@ -2416,9 +2416,9 @@ JAMIE: You guys are a real pleasure. But I gotta go.
 CAPTION (Jamie): "What an asshole," someone says. Right now, I'm fine with that.
 
 
-CHAPTER 8 — "WHEN LIFE LOOKS LIKE EASY STREET"
+CHAPTER 8 -- "WHEN LIFE LOOKS LIKE EASY STREET"
 
-PAGE 74 (5 panels)
+PAGE 74
 
 PANEL 1
 
@@ -2455,7 +2455,7 @@ Jamie out on the street, the morning anxiety gone for once. He spots a folded $2
 CAPTION (Jamie): For the first time since that night, the cloud's lifted.
 
 
-PAGE 75 (4 panels)
+PAGE 75
 
 PANEL 1
 
@@ -2482,11 +2482,11 @@ Jamie inside the corner store, waiting on a large coffee. A voice from behind hi
 VOICE (off): Excuse me… Jamie?
 
 
-PAGE 76 — SPLASH (PAGE-TURN REVEAL)
+PAGE 76 -- SPLASH
 
-PANEL 1 (full-page splash)
+PANEL 1
 
-Jamie turns, and there she is. BRITTANY (mid-30s, tall, broad-shouldered, thick, overwhelmingly beautiful — "charisma personified, like a super moon"). Framed in the bodega doorway, soft morning light haloing her. Grief-worn but radiant, holding herself with surgeon's calm. The most striking figure in the book.
+Jamie turns, and there she is. BRITTANY (mid-30s, tall, broad-shouldered, thick, overwhelmingly beautiful -- "charisma personified, like a super moon"). Framed in the bodega doorway, soft morning light haloing her. Grief-worn but radiant, holding herself with surgeon's calm. The most striking figure in the book.
 
 BRITTANY: Sorry to bother you. I tried you at your place, but you didn't answer.
 
@@ -2495,7 +2495,7 @@ BRITTANY: My name is Brittany. I'm Dean Miller's sister.
 CAPTION (Jamie): I'm looking her dead in the face when she says it. And I don't see a thing.
 
 
-PAGE 77 (5 panels)
+PAGE 77
 
 PANEL 1
 
@@ -2534,7 +2534,7 @@ BRITTANY: I needed to talk to someone directly involved. To offer some perspecti
 BRITTANY: I reached out to the one person who was injured. He didn't respond. So I thought, maybe you.
 
 
-PAGE 78 (5 panels)
+PAGE 78
 
 PANEL 1
 
@@ -2544,7 +2544,7 @@ JAMIE: No, I'm glad you did. I'm just in shock. And riddled with guilt. I feel t
 
 BRITTANY: You feel terrible?
 
-JAMIE: No! That's not what I— I didn't mean to imply—
+JAMIE: No! That's not what I-- I didn't mean to imply--
 
 PANEL 2
 
@@ -2564,7 +2564,7 @@ PANEL 4
 
 Jamie, unable to hold it together, raising a hand.
 
-JAMIE: I'm sorry to cut you off. I thought I could handle this, but—
+JAMIE: I'm sorry to cut you off. I thought I could handle this, but--
 
 PANEL 5
 
@@ -2579,9 +2579,9 @@ BRITTANY: Okay.
 CAPTION (Jamie): I don't have an appointment. My whole day's been obliterated by Dean's sympathetic, reasonable, and wildly attractive sister.
 
 
-CHAPTER 9 — "A BOY LIKE THAT"
+CHAPTER 9 -- "A BOY LIKE THAT"
 
-PAGE 79 (5 panels — the dinner)
+PAGE 79
 
 PANEL 1
 
@@ -2603,7 +2603,7 @@ Brittany leaning in.
 
 BRITTANY: Tell me about yourself. What do you do?
 
-JAMIE: Um, I'm developing an app. It locates dropped money on the street. Metal in coins, ink in new bills, detectable by satellite. Finishing the algorithm—
+JAMIE: Um, I'm developing an app. It locates dropped money on the street. Metal in coins, ink in new bills, detectable by satellite. Finishing the algorithm--
 
 PANEL 4
 
@@ -2619,14 +2619,14 @@ PANEL 5
 
 The crows beat, the real connection.
 
-JAMIE: There's a guy who trained crows to find lost change. They're super smart—
+JAMIE: There's a guy who trained crows to find lost change. They're super smart--
 
 BRITTANY: I read that. I love crows.
 
 JAMIE: Me too!
 
 
-PAGE 80 (4 panels — the confession begins)
+PAGE 80
 
 PANEL 1
 
@@ -2659,7 +2659,7 @@ CAPTION (Jamie, flashback): A day after my dad left me with a generous bruise.
 VICTOR: Nice shiner.
 
 
-PAGE 81 (5 panels — Victor)
+PAGE 81
 
 PANEL 1
 
@@ -2687,7 +2687,7 @@ PANEL 4
 
 Flashback, the explosion. The father pulling over, unleashing fury, rights and lefts drawn as concussive impacts, the boy folding forward between his knees, arms over his head. Render the violence in stark, fractured panels-within-the-panel: flashes, not gore.
 
-FATHER (jagged lettering): You worthless— you're not my son— I hope you fucking die—
+FATHER: You worthless-- you're not my son-- I hope you fucking die--
 
 SFX: WHAK • WHAK
 
@@ -2698,9 +2698,9 @@ Flashback, the gear-shift detail. A small, specific, terrible image: the boy jam
 CAPTION (Jamie, flashback): Thank god the old Cutlass had broken down.
 
 
-PAGE 82 — SPLASH
+PAGE 82 -- SPLASH
 
-PANEL 1 (full-page splash)
+PANEL 1
 
 Young Jamie, ejected from the car, lying on a fresh white snowbank by the roadside, face bloodied. The car's taillights receding. The snow around his head going pink. His expression is not pain. It's relief. Numbness. Almost peace. Heavy snow falling, blanketing everything, silent.
 
@@ -2711,7 +2711,7 @@ CAPTION (Jamie): It started to snow on the way up. The fresh snow felt so good o
 CAPTION (Jamie): I was numb. I was comfortable. Fine with life ending, right then.
 
 
-PAGE 83 (5 panels)
+PAGE 83
 
 PANEL 1
 
@@ -2756,7 +2756,7 @@ BRITTANY: And this was worse than when he hit you?
 JAMIE: Much. He'd mock me until I cried, then walk away feeling better about himself. That's when I realized he never cared.
 
 
-PAGE 84 (4 panels — hotel)
+PAGE 84
 
 PANEL 1
 
@@ -2785,7 +2785,7 @@ After. Jamie on his back, basking, terrified.
 CAPTION (Jamie): I don't want this night to end.
 
 
-PAGE 85 (5 panels — morning / the urging)
+PAGE 85
 
 PANEL 1
 
@@ -2828,7 +2828,7 @@ JAMIE: Brittany, please, don't ask that.
 BRITTANY: My entire world was rocked by a failure to communicate. I don't want that for you. I'll come. For support.
 
 
-PAGE 86 (5 panels — second mother visit)
+PAGE 86
 
 PANEL 1
 
@@ -2864,29 +2864,29 @@ PANEL 5
 
 Close on the mother, venomous.
 
-MOTHER: You want to do the right thing? You brought this bitch into my house to fuck and leave me with NOTHING. You're a worthless piece of shit. Now take your ho and get the FUCK out—
+MOTHER: You want to do the right thing? You brought this bitch into my house to fuck and leave me with NOTHING. You're a worthless piece of shit. Now take your ho and get the FUCK out--
 
 
-PAGES 87–88 — DOUBLE-PAGE SPREAD (Brittany defends him)
+PAGES 87–88 -- DOUBLE-PAGE SPREAD
 
-LEFT PAGE (build)
+LEFT PAGE
 
 The mother rising in the chair, finger jabbing, mouth opening on the unforgivable word.
 
-MOTHER: —watch it or what, YOU DUMB N—
+MOTHER: --watch it or what, YOU DUMB N--
 
-RIGHT PAGE (the eruption — dominant image)
+RIGHT PAGE
 
 BRITTANY in motion: she's grabbed the vodka bottle off the TV tray, smashed it against the tray's edge, glass exploding outward in a glittering arc, and now holds the jagged business-end leveled at the mother, who recoils into the recliner in genuine, never-before-seen fear. Jamie behind Brittany, stunned. Brittany, towering, fearless, the protector Jamie never had.
 
 SFX: SMASH • BANG • CRASH
 
-BRITTANY: Bitch — you finish that sentence, I will cut you. Keep your raggedy-ass lips shut till we walk out that door. Then drown yourself in a bottle.
+BRITTANY: Bitch -- you finish that sentence, I will cut you. Keep your raggedy-ass lips shut till we walk out that door. Then drown yourself in a bottle.
 
 BRITTANY (final, ice): We. Don't. Give. A. Fuck.
 
 
-PAGE 89 (4 panels)
+PAGE 89
 
 PANEL 1
 
@@ -2895,17 +2895,17 @@ Outside, daylight. Jamie collapses into Brittany's embrace, sobbing.
 JAMIE: Imsosorry, I'm not her. I'm not worthless. I love you. I love you. I want to do the right thing. I love you, I swear.
 
 
-CHAPTER 10 — "WHO'S THE MORE FOOLISH" (THE DEAL)
+CHAPTER 10 -- "WHO'S THE MORE FOOLISH" (THE DEAL)
 
 PAGE 93
 
 PANEL 1
 
-Full-width temporal cue. Title-card treatment overlaid on a wide night shot of Dean stepping off his townhouse stoop — the exact image closing Chapter 6. Same coat, same posture.
+Full-width temporal cue. Title-card treatment overlaid on a wide night shot of Dean stepping off his townhouse stoop -- the exact image closing Chapter 6. Same coat, same posture.
 
-CAPTION (centered, title-card): THE NIGHT BEFORE.
+CAPTION: THE NIGHT BEFORE.
 
-CAPTION (Dean, gold box): I need to be amongst the living. Or amongst the dead.
+CAPTION (Dean): I need to be amongst the living. Or amongst the dead.
 
 PANEL 2
 
@@ -2915,13 +2915,13 @@ CAPTION (Dean): I cross 14th and keep walking. No destination.
 
 PANEL 3
 
-Dean passing StuyTown. In a lit window above, a ghostly half-remembered woman flickers — a memory, not a real person.
+Dean passing StuyTown. In a lit window above, a ghostly half-remembered woman flickers -- a memory, not a real person.
 
 CAPTION (Dean): Without a future, I'm forced to live in the past.
 
 PANEL 4
 
-Dean moving through Gramercy, Murray Hill. A quick row of small hazy inset "memory windows" — each a different woman, impressionistic, interchangeable: a punk bartender, a tiny lawyer, a folk singer with a Boxer dog.
+Dean moving through Gramercy, Murray Hill. A quick row of small hazy inset "memory windows" -- each a different woman, impressionistic, interchangeable: a punk bartender, a tiny lawyer, a folk singer with a Boxer dog.
 
 CAPTION (Dean): Every neighborhood has its landmark.
 
@@ -2942,13 +2942,13 @@ CAPTION (Dean): Our dad kept a place over here.
 
 PANEL 2
 
-Dean, a flash of resolve. A vision/inset of his young assistant DENISE at a desk — capable, confident.
+Dean, a flash of resolve. A vision/inset of his young assistant DENISE at a desk -- capable, confident.
 
 CAPTION (Dean): I'll be damned if I fail every woman in my life.
 
 PANEL 3
 
-Dean arrives at the corner of 73rd and 3rd. JG MELON'S — golden-lit windows, jammed. He shoulders through a clump of loud alpha bros, bumping the loudest.
+Dean arrives at the corner of 73rd and 3rd. JG MELON'S -- golden-lit windows, jammed. He shoulders through a clump of loud alpha bros, bumping the loudest.
 
 CAPTION (Dean): A nice little shoulder bump.
 
@@ -2963,7 +2963,7 @@ PAGE 95
 
 PANEL 1
 
-Right beside Dean at the bar — a hunched, miserable man being reamed out by a woman with a bag over her shoulder. It's JAMIE. First time the two characters share a panel. The reader's stomach should drop. Dean watches from the side.
+Right beside Dean at the bar -- a hunched, miserable man being reamed out by a woman with a bag over her shoulder. It's JAMIE. First time the two characters share a panel. The reader's stomach should drop. Dean watches from the side.
 
 EX-GIRLFRIEND (mid-tirade): It's like your life is going backwards. You're like Benjamin Buttons, but uglier. You're Benjamin Red Buttons.
 
@@ -2973,7 +2973,7 @@ CAPTION (Dean): Right next to me, some poor chump getting reamed out by his girl
 
 PANEL 2
 
-The ex storms out. Jamie left with an empty glass, humiliated. Dean turns to him — easy, no judgment.
+The ex storms out. Jamie left with an empty glass, humiliated. Dean turns to him -- easy, no judgment.
 
 DEAN: Let me get you a drink. That was brutal. I'm Dean.
 
@@ -2991,7 +2991,7 @@ PANEL 4
 
 Jamie spiraling into self-pity. Dean half-listening, but something is catching.
 
-JAMIE: I had a difficult upbringing. My parents hated me. Her whole family was close — I loved the camaraderie. Maybe I just stopped trying.
+JAMIE: I had a difficult upbringing. My parents hated me. Her whole family was close -- I loved the camaraderie. Maybe I just stopped trying.
 
 DEAN: You do sound like a whiney bitch.
 
@@ -3024,7 +3024,7 @@ Dean studying him now. Something turning over behind his eyes.
 
 DEAN: You're about a hundred miles from fine.
 
-JAMIE: No way — I say the same thing. Not as cool. But the whole hundred-miles thing.
+JAMIE: No way -- I say the same thing. Not as cool. But the whole hundred-miles thing.
 
 PANEL 3
 
@@ -3055,11 +3055,11 @@ PANEL 1
 
 Jamie back on the stool, lit up, childish gusto.
 
-JAMIE: You were right — this stuff is terrific! Thank you. Really.
+JAMIE: You were right -- this stuff is terrific! Thank you. Really.
 
 DEAN: Let's get out of here. Back to my place. Have some drinks.
 
-JAMIE: Yeah — sure!
+JAMIE: Yeah -- sure!
 
 PANEL 2
 
@@ -3075,17 +3075,17 @@ CAPTION (Dean): This guy kinda gets it.
 
 PANEL 3
 
-Jamie rambling. A small FLASHBACK INSET within the panel — a stopped cab; a WELL-DRESSED MAN WITH A DISTINCTIVE PARTED WAVY FLOP OF HAIR (this is DEREK, though the reader cannot know yet) jumps in; a scuffle; Jamie's flailing fist accidentally connects with the man's nose before the man punches Jamie and bolts. Render the man's hair very specifically — this is the load-bearing plant for Chapter 12.
+Jamie rambling. A small FLASHBACK INSET within the panel -- a stopped cab; a WELL-DRESSED MAN WITH A DISTINCTIVE PARTED WAVY FLOP OF HAIR (this is DEREK, though the reader cannot know yet) jumps in; a scuffle; Jamie's flailing fist accidentally connects with the man's nose before the man punches Jamie and bolts. Render the man's hair very specifically -- this is the load-bearing plant for Chapter 12.
 
-SFX (inset): CRUNCH
+SFX: CRUNCH
 
-JAMIE: It's gotten awful down here. I was in a cab at 13th Step and this asshole jumps in. I tell him to leave, we scuffle, I think I caught his nose — then he clocks me and runs off.
+JAMIE: It's gotten awful down here. I was in a cab at 13th Step and this asshole jumps in. I tell him to leave, we scuffle, I think I caught his nose -- then he clocks me and runs off.
 
 PANEL 4
 
 Jamie realizing his blunder.
 
-JAMIE: Dammit. You work on Wall Street, don't you. I didn't mean you. You're awesome! Bros are like Sandpeople — one's fine, but you want nothing to do with them in greater numbers.
+JAMIE: Dammit. You work on Wall Street, don't you. I didn't mean you. You're awesome! Bros are like Sandpeople -- one's fine, but you want nothing to do with them in greater numbers.
 
 DEAN: What the fuck are you talking about?
 
@@ -3093,18 +3093,18 @@ PANEL 5
 
 Through the windshield, Dean spots CRYSTAL exiting their townhouse with a bag. He cuts Jamie off and tells the driver to stop short.
 
-DEAN: Here. Cash. Run to the store — grab beer, cigarettes, burn the whole hundred. I'm right over there. Ring when you get back.
+DEAN: Here. Cash. Run to the store -- grab beer, cigarettes, burn the whole hundred. I'm right over there. Ring when you get back.
 
 
 PAGE 98
 
 PANEL 1
 
-Jamie gone. Dean pays, gets out, calls to Crystal on the stoop. She startles — she expected him to be gone.
+Jamie gone. Dean pays, gets out, calls to Crystal on the stoop. She startles -- she expected him to be gone.
 
 DEAN: Hey.
 
-CRYSTAL: Oh — hey. I thought you were gone for the night.
+CRYSTAL: Oh -- hey. I thought you were gone for the night.
 
 DEAN: Went out for a bit. Although I know where you're headed.
 
@@ -3122,7 +3122,7 @@ PANEL 3
 
 Dean, raw. The coke making him honest.
 
-DEAN: I'm on borrowed time. In my mind, all you have to do is say the right thing — and in six months it's in the past.
+DEAN: I'm on borrowed time. In my mind, all you have to do is say the right thing -- and in six months it's in the past.
 
 CRYSTAL: You really think that's what I'm doing?
 
@@ -3153,23 +3153,23 @@ PAGE 99
 
 PANEL 1
 
-Dean alone on the stoop. Down the block, JAMIE comes bounding back — arms loaded with bodega bags, wide silly grin.
+Dean alone on the stoop. Down the block, JAMIE comes bounding back -- arms loaded with bodega bags, wide silly grin.
 
-CAPTION (Dean): Her sentimental departure — interrupted.
+CAPTION (Dean): Her sentimental departure -- interrupted.
 
 PANEL 2
 
 Jamie unloading everything onto the stoop.
 
-JAMIE: I got beers! Marlboros! P-Funks! Newports! Oh — and a candy bar in case you're hungry. You like O'Henry?
+JAMIE: I got beers! Marlboros! P-Funks! Newports! Oh -- and a candy bar in case you're hungry. You like O'Henry?
 
 DEAN: I hate it. C'mon. Let's go inside.
 
 PANEL 3
 
-Interior — the three-story townhouse from Jamie's awed POV. His jaw drops. In the background, visible low on the wall near the shelving: THE WALL GASH from the thrown Hamptons photo (Chapter 3 continuity).
+Interior -- the three-story townhouse from Jamie's awed POV. His jaw drops. In the background, visible low on the wall near the shelving: THE WALL GASH from the thrown Hamptons photo (Chapter 3 continuity).
 
-JAMIE: Wai — What? Holy Crow. This whole place is yours?!
+JAMIE: Wai -- What? Holy Crow. This whole place is yours?!
 
 DEAN: Yeah. Bathroom's the third door, upstairs.
 
@@ -3186,7 +3186,7 @@ PANEL 1
 
 DEAN'S STUDY. Leather couches, a Klimt, bookshelves. The "GEKKO THE GREAT" framed magazine cover on the wall. Wall gash in background. Jamie plops onto a couch as Dean lays out lines on a mirror.
 
-JAMIE: Man — you are the real-deal Wall Street guy. How'd you get all this, so fast, so young?
+JAMIE: Man -- you are the real-deal Wall Street guy. How'd you get all this, so fast, so young?
 
 DEAN: I had some help. My dad is Reginald Miller.
 
@@ -3218,7 +3218,7 @@ PANEL 5
 
 Close on Jamie. The despair leveled and serious.
 
-JAMIE: No real friends. No family. Zero income. Ruined credit. I've lost all hope. I'm basically waiting to die. Like Sandy Cohen quoted Steven Seagal — the anticipation of death is worse than death itself.
+JAMIE: No real friends. No family. Zero income. Ruined credit. I've lost all hope. I'm basically waiting to die. Like Sandy Cohen quoted Steven Seagal -- the anticipation of death is worse than death itself.
 
 
 PAGE 101
@@ -3253,7 +3253,7 @@ DEAN: Nope. This shit is all too real.
 
 PANEL 4
 
-Dean grabs an iPad — medical correspondence, MRI data, specialist letterhead. Turns the screen toward Jamie.
+Dean grabs an iPad -- medical correspondence, MRI data, specialist letterhead. Turns the screen toward Jamie.
 
 CAPTION (Dean): I let him marinate. Blast a couple lines. Then speak.
 
@@ -3264,13 +3264,13 @@ Close on Dean. The line that turns the whole book.
 DEAN: I want to help you out.
 
 
-PAGE 102 — FULL-PAGE SPLASH (the pitch crystallized)
+PAGE 102 -- FULL-PAGE SPLASH
 
 PANEL 1
 
-Dean standing in the study, lit by the desk lamp, ARM EXTENDED — the GLOCK resting in his open palm, offered toward Jamie and toward the reader. Jamie is small in the background, frozen on the couch. Around them: the coke mirror, the "Gekko the Great" cover, the wall gash, the two envelopes Dean hasn't produced yet but will. A dying man holding out the instrument of his own murder as a gift.
+Dean standing in the study, lit by the desk lamp, ARM EXTENDED -- the GLOCK resting in his open palm, offered toward Jamie and toward the reader. Jamie is small in the background, frozen on the couch. Around them: the coke mirror, the "Gekko the Great" cover, the wall gash, the two envelopes Dean hasn't produced yet but will. A dying man holding out the instrument of his own murder as a gift.
 
-DEAN: Tomorrow night, when a restaurant of my choosing is at full tilt — I'll text you a time and a name. I bust in. Open fire. You take the gun from my hand. Put a bullet in my head. And save the day.
+DEAN: Tomorrow night, when a restaurant of my choosing is at full tilt -- I'll text you a time and a name. I bust in. Open fire. You take the gun from my hand. Put a bullet in my head. And save the day.
 
 DEAN: Sully Sullenberger times a million. A real-life John McClane. You get a second chance at life. And I get put out of my misery.
 
@@ -3279,7 +3279,7 @@ PAGE 103
 
 PANEL 1
 
-Jamie shaking his head, lighting a smoke, doing a line, drinking — all at once. Controlled panic.
+Jamie shaking his head, lighting a smoke, doing a line, drinking -- all at once. Controlled panic.
 
 JAMIE: ARE YOU OUT OF YOUR VULCAN MIND?!
 
@@ -3301,7 +3301,7 @@ PANEL 3
 
 Dean pressing his argument, patient.
 
-DEAN: You spent the whole evening telling me you have nothing to live for. Now I offer you a chance to change all that — and you're talking to me like I'm crazy.
+DEAN: You spent the whole evening telling me you have nothing to live for. Now I offer you a chance to change all that -- and you're talking to me like I'm crazy.
 
 JAMIE: Murdering you is hardly an opportunity.
 
@@ -3311,13 +3311,13 @@ Dean, flat.
 
 DEAN: You're not murdering me. I'm dying. And I've already got two failed suicide attempts. Think of it as assisted.
 
-JAMIE: Can't you just — give me money? A job?
+JAMIE: Can't you just -- give me money? A job?
 
 PANEL 5
 
 Dean explaining. Patient.
 
-DEAN: Money goes to my sister. She'll do real good with it. And the company — I'm putting my assistant in charge. If her first move is hiring some unqualified dude, the board opens fire on her.
+DEAN: Money goes to my sister. She'll do real good with it. And the company -- I'm putting my assistant in charge. If her first move is hiring some unqualified dude, the board opens fire on her.
 
 JAMIE: I'll go to the cops.
 
@@ -3325,7 +3325,7 @@ PANEL 6
 
 Dean not threatened at all.
 
-DEAN: You're not going to no cops. Walk in all fucked up and explain this? Even if they believe you — I've got money. Lawyers. It'll cause you more headaches than me.
+DEAN: You're not going to no cops. Walk in all fucked up and explain this? Even if they believe you -- I've got money. Lawyers. It'll cause you more headaches than me.
 
 
 PAGE 104
@@ -3336,7 +3336,7 @@ Jamie, a last-ditch.
 
 JAMIE: I've never held a gun. Do you even have a gun?
 
-JAMIE (quieter): No — don't —
+JAMIE (quieter): No -- don't --
 
 PANEL 2
 
@@ -3350,7 +3350,7 @@ PANEL 3
 
 Jamie staring at the gun, hands up.
 
-JAMIE: Look at that thing. I can't shoot you — I've got these little Ariana Grande hands. I'd fumble around. It'd be something out of a Woody Allen movie.
+JAMIE: Look at that thing. I can't shoot you -- I've got these little Ariana Grande hands. I'd fumble around. It'd be something out of a Woody Allen movie.
 
 DEAN: We'll figure out the choreography.
 
@@ -3364,7 +3364,7 @@ DEAN: "Punch me out." No. The fact that you said "punch me out" makes it an impo
 
 PANEL 5
 
-Jamie's final escalating objection. Dean's answer — the sting in the tail.
+Jamie's final escalating objection. Dean's answer -- the sting in the tail.
 
 JAMIE: I won't be able to handle the premeditated guilt. Or lie under interrogation. I'm not Keyser Söze.
 
@@ -3387,13 +3387,13 @@ PANEL 2
 
 Dean conceding the moral point honestly. This is the chapter's moral hinge.
 
-DEAN: I won't lie. That's a fair point. All I can say is — that shit's not going away anytime soon. Maybe a close call helps them put things in perspective.
+DEAN: I won't lie. That's a fair point. All I can say is -- that shit's not going away anytime soon. Maybe a close call helps them put things in perspective.
 
-DEAN: I've got cancer. A hundred percent gone in months. If some god said "psyche, you get to live" — you think I'd be pissed, or elated as fuck?
+DEAN: I've got cancer. A hundred percent gone in months. If some god said "psyche, you get to live" -- you think I'd be pissed, or elated as fuck?
 
 PANEL 3
 
-Jamie almost standing to leave. Dean drops the bravado entirely — pure terror underneath.
+Jamie almost standing to leave. Dean drops the bravado entirely -- pure terror underneath.
 
 DEAN: I don't want to die. I'm fucking scared to death of it. The unknown freaks me the fuck out. I used to lie awake wondering what happens when it all ends.
 
@@ -3411,9 +3411,9 @@ Jamie standing to leave. Then Dean's line stops him. Jamie halts, back to us.
 
 JAMIE: Sorry. I have to get out of here.
 
-DEAN: If you leave — I'm gonna kill people.
+DEAN: If you leave -- I'm gonna kill people.
 
-CAPTION (Dean): This — not the appeals — is what gets him.
+CAPTION (Dean): This -- not the appeals -- is what gets him.
 
 
 PAGE 106
@@ -3430,7 +3430,7 @@ DEAN: You were at a bar and told a stranger you had nothing to live for. You tol
 
 PANEL 3
 
-Jamie, head in hands, motionless. A long held beat. Then he lifts his face — traumatized, calculating.
+Jamie, head in hands, motionless. A long held beat. Then he lifts his face -- traumatized, calculating.
 
 JAMIE: Okay. Let's say I do this. You shoot people. I stop you. It's all our lives or yours. I pull it off. The others realize how precious life is. My life improves the way you say it will. Every single thing works out for the betterment of everyone involved.
 
@@ -3453,19 +3453,19 @@ PANEL 2
 
 Jamie alone in the study. The high crashing into paranoia. He calls out.
 
-JAMIE: Hey — Dean? …DEAN?
+JAMIE: Hey -- Dean? …DEAN?
 
-CAPTION (Jamie, gray): Without conversation, the depths of my high settle in.
+CAPTION (Jamie): Without conversation, the depths of my high settle in.
 
 PANEL 3
 
-Jamie at the bottom of the stairs, frozen — is Dean getting another gun? He cannot make himself run. Pacing, sitting, standing.
+Jamie at the bottom of the stairs, frozen -- is Dean getting another gun? He cannot make himself run. Pacing, sitting, standing.
 
 CAPTION (Jamie): This is the moment to run.
 
 PANEL 4
 
-Dean descends — cool as a cucumber — holding two beers and a sealed envelope.
+Dean descends -- cool as a cucumber -- holding two beers and a sealed envelope.
 
 DEAN: Here you go. So, about your last worry. I got it covered.
 
@@ -3475,30 +3475,30 @@ Dean hands Jamie the envelope.
 
 JAMIE: What's this?
 
-DEAN: The answer to your question. A letter to my lawyer. He's a killer. Big retainer. You'll be alright. And — drop this other one in the mail for him.
+DEAN: The answer to your question. A letter to my lawyer. He's a killer. Big retainer. You'll be alright. And -- drop this other one in the mail for him.
 
 
 PAGE 108
 
 PANEL 1
 
-Jamie, sobering for a moment. His last real objection — and the most important one.
+Jamie, sobering for a moment. His last real objection -- and the most important one.
 
-JAMIE: I don't want to be the white boy who shoots a Black man who was "trying" to hurt people. Even perceived as a hero — I don't want that.
+JAMIE: I don't want to be the white boy who shoots a Black man who was "trying" to hurt people. Even perceived as a hero -- I don't want that.
 
 PANEL 2
 
 Dean, steady and generous with this answer. The most grace he's shown all night.
 
-DEAN: People are gonna say what they're gonna say. You know the truth. You know I'm asking you to do this. As long as you're not hiding some deep hatred — you're fine.
+DEAN: People are gonna say what they're gonna say. You know the truth. You know I'm asking you to do this. As long as you're not hiding some deep hatred -- you're fine.
 
 DEAN: It's on you how much you let those opinions in. Don't. Trust me. It'll work out.
 
 PANEL 3
 
-Dean handing over a few hundred dollars and a handful of pills — the Valium.
+Dean handing over a few hundred dollars and a handful of pills -- the Valium.
 
-DEAN: Per diem. Whole thing should go down tomorrow — but in case it takes an extra day. And those are Valium. You'll be glad you have them at some point.
+DEAN: Per diem. Whole thing should go down tomorrow -- but in case it takes an extra day. And those are Valium. You'll be glad you have them at some point.
 
 CAPTION (Jamie): Pointless to persuade a dying man who's done this much coke.
 
@@ -3507,13 +3507,13 @@ PANEL 4
 Jamie sticks out his hand for a shake. Dean ignores it and pulls him into a strong, full embrace. Build into the spread.
 
 
-PAGES 109–110 — DOUBLE-PAGE SPREAD (the hug — tragic intimacy)
+PAGES 109–110 -- DOUBLE-PAGE SPREAD
 
 SPREAD
 
 The full two pages. DEAN and JAMIE embracing at the center of the warm-gold study. Tender, not awkward. Two doomed strangers who, for one night, were the only friend the other had. Around them in the background: the Glock on the desk, the coke mirror, the two envelopes, the "Gekko the Great" cover, the wall gash. Everything that brought them here. Everything that will undo them.
 
-CAPTION (Jamie, gray): Even in the middle of this, I found myself wishing it was under different circumstances. That we were actual friends. Hugging about anything else.
+CAPTION (Jamie): Even in the middle of this, I found myself wishing it was under different circumstances. That we were actual friends. Hugging about anything else.
 
 DEAN (small, into the embrace): Jamie.
 
@@ -3532,7 +3532,7 @@ JAMIE: Right. I hope I don't see you soon.
 
 PANEL 2
 
-EXTERIOR, night. Jamie on the street — both thrilled and terrified — the two envelopes in hand. He stops at a corner mailbox.
+EXTERIOR, night. Jamie on the street -- both thrilled and terrified -- the two envelopes in hand. He stops at a corner mailbox.
 
 CAPTION (Jamie): I should trash both letters. Let whatever's going to happen happen.
 
@@ -3542,7 +3542,7 @@ WORDLESS BEAT. Jamie drops the stamped lawyer envelope into the mailbox slot. He
 
 SFX: clunk
 
-CAPTION (Jamie): The thought of putting this burden on someone else — even a defense attorney — helps.
+CAPTION (Jamie): The thought of putting this burden on someone else -- even a defense attorney -- helps.
 
 PANEL 4
 
@@ -3559,7 +3559,7 @@ CAPTION (Jamie): I drank in hopes of passing out. To miss the text.
 CAPTION (Jamie): That never happened.
 
 
-PAGE 112 — THE LOOP CLOSES
+PAGE 112 -- THE LOOP CLOSES
 
 PANEL 1
 
@@ -3567,35 +3567,33 @@ Extreme close-up on the phone screen. One text from "DEAN." Insert text on scree
 
 PANEL 2
 
-A REPRISE of the exact first image of Chapter 1 — JAMIE alone at the Balthazar bar, empty whiskey glass, two-day-old clothes. Same framing, same composition as Chapter 1. But now the reader understands. He is not waiting for Lana. He is waiting for Dean. For the signal.
+A REPRISE of the exact first image of Chapter 1 -- JAMIE alone at the Balthazar bar, empty whiskey glass, two-day-old clothes. Same framing, same composition as Chapter 1. But now the reader understands. He is not waiting for Lana. He is waiting for Dean. For the signal.
 
 CAPTION (Jamie): I got the text.
 
 PANEL 3
 
-The Balthazar door FLINGS open. A silhouette fills the frame — but now we know whose. DEAN. Gun raised. The staged massacre beginning. Render to rhyme exactly with Chapter 1, Pages 6-7. Same composition, same panel framing, same camera angle.
+The Balthazar door FLINGS open. A silhouette fills the frame -- but now we know whose. DEAN. Gun raised. The staged massacre beginning. Render to rhyme exactly with Chapter 1, Pages 6-7. Same composition, same panel framing, same camera angle.
 
 SFX: BANG BANG BANG
 
 
-PAGE 112 — continued from Panel 4
-
 PANEL 4
 
-Close two-shot. DEAN mid-rampage, sweeping toward Jamie. For the briefest instant the reader catches what was missed the first time — Dean's eyes finding Jamie's. A signal. A plea. NOW. The half-second eye-contact from Chapter 1, recontextualized as a goodbye between friends.
+Close two-shot. DEAN mid-rampage, sweeping toward Jamie. For the briefest instant the reader catches what was missed the first time -- Dean's eyes finding Jamie's. A signal. A plea. NOW. The half-second eye-contact from Chapter 1, recontextualized as a goodbye between friends.
 
 CAPTION (Jamie): This is my moment.
 
 CAPTION (Jamie): That is the last thought I have.
 
 
-CHAPTER 11 — "THE LETTERS"
+CHAPTER 11 -- "THE LETTERS"
 
 PAGE 113
 
 PANEL 1
 
-Jamie's apartment, morning — cleaner than we've ever seen it. He throws the worn Nike duffel onto the bed. LA airline tags still attached.
+Jamie's apartment, morning -- cleaner than we've ever seen it. He throws the worn Nike duffel onto the bed. LA airline tags still attached.
 
 CAPTION (Jamie): Back from Brittany's hotel.
 
@@ -3607,7 +3605,7 @@ CAPTION (Jamie): I rip off these catalysts of good fortune.
 
 PANEL 3
 
-Jamie carries the tags to the bathroom trash — and is confronted by the BLOODY-CLOTHES BAG, still there. He pauses over it.
+Jamie carries the tags to the bathroom trash -- and is confronted by the BLOODY-CLOTHES BAG, still there. He pauses over it.
 
 CAPTION (Jamie): An even more powerful reminder.
 
@@ -3632,11 +3630,11 @@ The BUZZER sounds. For once Jamie doesn't flinch. He calmly presses the door but
 
 SFX: BZZT
 
-CAPTION (Jamie): For the first time I can remember — it doesn't startle me.
+CAPTION (Jamie): For the first time I can remember -- it doesn't startle me.
 
 PANEL 2
 
-The door bangs open. A tall, thin woman in jeans and a hoodie shoves past him into the apartment — eyes blazing. This is CRYSTAL, casual and furious. Distinct from her Chapter 3 satin-pants-and-halter and her Chapter 4 media-poise composure.
+The door bangs open. A tall, thin woman in jeans and a hoodie shoves past him into the apartment -- eyes blazing. This is CRYSTAL, casual and furious. Distinct from her Chapter 3 satin-pants-and-halter and her Chapter 4 media-poise composure.
 
 CRYSTAL: Let's talk, asshole. Because you have a big fucking problem.
 
@@ -3654,17 +3652,17 @@ Recognition hits Jamie like a fist to the gut. Dean's fiancée.
 
 CAPTION (Jamie): It took a beat. Then those daggers find my stomach.
 
-JAMIE: Okay — sure. I'm so sorry for everything that happened.
+JAMIE: Okay -- sure. I'm so sorry for everything that happened.
 
 CRYSTAL: Shut the fuck up with that.
 
 PANEL 5
 
-Crystal's eyes cut to the bed — the half-packed duffel.
+Crystal's eyes cut to the bed -- the half-packed duffel.
 
 CRYSTAL: So. You two are blowing town. Quick.
 
-CAPTION (Jamie): About the last thing I expected — or wanted — this person to say.
+CAPTION (Jamie): About the last thing I expected -- or wanted -- this person to say.
 
 
 PAGE 115
@@ -3673,7 +3671,7 @@ PANEL 1
 
 Jamie playing coy, stalling.
 
-JAMIE: Now I have to ask — what the hell are you talking about?
+JAMIE: Now I have to ask -- what the hell are you talking about?
 
 CRYSTAL: I know what you did.
 
@@ -3689,7 +3687,7 @@ CAPTION (Jamie): I'm screwed.
 
 PANEL 3
 
-Embedded recap — milky white border. A compressed three-panel inset strip, wordless: Dean and Jamie in the cab; Dean sending Jamie to the bodega; Crystal inside the store, unseen, clocking Jamie through the glass. Keep the insets small. Reader already knows this scene from Chapter 10.
+Embedded recap -- milky white border. A compressed three-panel inset strip, wordless: Dean and Jamie in the cab; Dean sending Jamie to the bodega; Crystal inside the store, unseen, clocking Jamie through the glass. Keep the insets small. Reader already knows this scene from Chapter 10.
 
 CAPTION (Jamie): That's where Dean sent me for beer. She was inside.
 
@@ -3701,9 +3699,9 @@ CRYSTAL: There's something rotten here. I'm not standing around while you figure
 
 PANEL 5
 
-Jamie lunging — a bluff. Buying time. His mind on the kept envelope.
+Jamie lunging -- a bluff. Buying time. His mind on the kept envelope.
 
-JAMIE: Before you bring the media into this — you're gonna want to see what I've got.
+JAMIE: Before you bring the media into this -- you're gonna want to see what I've got.
 
 CAPTION (Jamie): I gotta keep her here. Till I can find that letter.
 
@@ -3716,7 +3714,7 @@ Two-shot. Crystal impatient, Jamie scrambling for words.
 
 CRYSTAL: What are you talking about?
 
-JAMIE: An insurance policy. From Dean. An envelope that would serve as insurance—
+JAMIE: An insurance policy. From Dean. An envelope that would serve as insurance--
 
 CRYSTAL: Just show me what the fuck you're talking about.
 
@@ -3724,7 +3722,7 @@ PANEL 2
 
 Jamie scrambling into the bathroom. He pulls the soiled jeans from the BLOODY-CLOTHES BAG and feels the back pocket. The envelope is there.
 
-CAPTION (Jamie): Inside the back pocket — there's something.
+CAPTION (Jamie): Inside the back pocket -- there's something.
 
 PANEL 3
 
@@ -3751,7 +3749,7 @@ PAGE 117
 
 PANEL 1
 
-Crystal re-ascends — minus the gusto, but with a strange expectancy, like she half-knew this existed. She brushes past him.
+Crystal re-ascends -- minus the gusto, but with a strange expectancy, like she half-knew this existed. She brushes past him.
 
 CRYSTAL: And where is this letter?
 
@@ -3767,9 +3765,9 @@ JAMIE: Nothing. It was completely random. I think.
 
 PANEL 3
 
-Jamie recounting. Behind his spoken words, a small THREE-PANEL WORDLESS INSET STRIP — impressionistic, not re-staged: Dean's open palm with the Glock; the two men at the bar; the hug. Keep the insets tight and subordinate to the dialogue.
+Jamie recounting. Behind his spoken words, a small THREE-PANEL WORDLESS INSET STRIP -- impressionistic, not re-staged: Dean's open palm with the Glock; the two men at the bar; the hug. Keep the insets tight and subordinate to the dialogue.
 
-JAMIE: I was in a terrible place. He gave me drugs. Invited me over. Then — he's dying. Two options: he goes to a restaurant and shoots a bunch of people. Or I show up and stop him. I figured it wouldn't hurt to show up.
+JAMIE: I was in a terrible place. He gave me drugs. Invited me over. Then -- he's dying. Two options: he goes to a restaurant and shoots a bunch of people. Or I show up and stop him. I figured it wouldn't hurt to show up.
 
 PANEL 4
 
@@ -3785,9 +3783,9 @@ JAMIE: JG Melon's. Thursday night.
 
 PANEL 5
 
-Crystal tearing open the envelope and beginning to read. Her face drops instantly — focus narrowing, composure faltering.
+Crystal tearing open the envelope and beginning to read. Her face drops instantly -- focus narrowing, composure faltering.
 
-CAPTION (Jamie): I can tell — it isn't a letter to his lawyer.
+CAPTION (Jamie): I can tell -- it isn't a letter to his lawyer.
 
 
 PAGE 118
@@ -3806,7 +3804,7 @@ JAMIE: What does it say?!
 
 PANEL 3
 
-Crystal — without looking up — drops the page and RUNS out of the apartment. Gone. The letter falls to the floor.
+Crystal -- without looking up -- drops the page and RUNS out of the apartment. Gone. The letter falls to the floor.
 
 PANEL 4
 
@@ -3815,15 +3813,15 @@ Jamie alone. He bends and picks up the fallen letter.
 CAPTION (Jamie): I should rush after her. I guess it doesn't make a difference now.
 
 
-PAGE 119 — FULL-PAGE SPLASH (Dean's letter to Crystal)
+PAGE 119 -- FULL-PAGE SPLASH
 
 PANEL 1
 
-The LETTER itself fills the page — Dean's clean, composed handwriting on cream Smythson stationery. Jamie's hands hold it at the edges, the grimy apartment soft-focus in the background. Render the text as a legible physical document.
+The LETTER itself fills the page -- Dean's clean, composed handwriting on cream Smythson stationery. Jamie's hands hold it at the edges, the grimy apartment soft-focus in the background. Render the text as a legible physical document.
 
-LETTER (handwritten, Dean's script): Crystal — Funny. I had an idea you'd put the pieces together. You're so fucking bright. One of the many reasons I love you, and will always love you. You devastated me. But I didn't do this out of spite. My fate was inevitable. If it's guilt — free yourself. I forgive you. But if it's greed — let it go. We made money through indiscretions. People will call it illegal. I've taken steps: kick up any dust, and charges get pressed. Let my sister have the money. And let the guy who gave you this be. Give him a shot at making something positive out of all this shit. I manipulated him — but I gave him a chance. He did something that helped me more than anything. In this case, the right thing is not what it appears. Give others the chance to be loved and forgiven. Always, Dean
+LETTER: Crystal -- Funny. I had an idea you'd put the pieces together. You're so fucking bright. One of the many reasons I love you, and will always love you. You devastated me. But I didn't do this out of spite. My fate was inevitable. If it's guilt -- free yourself. I forgive you. But if it's greed -- let it go. We made money through indiscretions. People will call it illegal. I've taken steps: kick up any dust, and charges get pressed. Let my sister have the money. And let the guy who gave you this be. Give him a shot at making something positive out of all this shit. I manipulated him -- but I gave him a chance. He did something that helped me more than anything. In this case, the right thing is not what it appears. Give others the chance to be loved and forgiven. Always, Dean
 
-CAPTION (Jamie, small, bottom corner): So it wasn't a plot to screw me over. I need to get to Brittany.
+CAPTION (Jamie): So it wasn't a plot to screw me over. I need to get to Brittany.
 
 
 PAGE 120
@@ -3836,9 +3834,9 @@ CAPTION (Jamie): It won't make things better. But I have to get out of here.
 
 PANEL 2
 
-A second cab — beaten to it by an ELDERLY WOMAN. Jamie makes a desperate plea.
+A second cab -- beaten to it by an ELDERLY WOMAN. Jamie makes a desperate plea.
 
-JAMIE: Excuse me, ma'am — is there any way I can have this cab? My girlfriend's very sick.
+JAMIE: Excuse me, ma'am -- is there any way I can have this cab? My girlfriend's very sick.
 
 OLD WOMAN: I don't care, jerk.
 
@@ -3856,16 +3854,16 @@ Jamie sprinting for the Astor Place station, bombing down the stairs. A train pu
 
 PANEL 5
 
-Jamie at the turnstile — MetroCard out, swiping, charging forward.
+Jamie at the turnstile -- MetroCard out, swiping, charging forward.
 
-SFX: zzzip — THUD
+SFX: zzzip -- THUD
 
 
-PAGE 121 — FULL-PAGE SPLASH (TITLE PAYOFF)
+PAGE 121 -- FULL-PAGE SPLASH
 
 PANEL 1
 
-Extreme close-up on the TURNSTILE READOUT — the exact same image as the Prologue, Page 2, now paid off and fully contextualized. Two glowing words dominate the page: INSUFFICIENT FARE Jamie's body is jackknifed against the locked turnstile bar in the mid-ground. The train doors stand open and waiting below. The whole book's thesis in two words.
+Extreme close-up on the TURNSTILE READOUT -- the exact same image as the Prologue, Page 2, now paid off and fully contextualized. Two glowing words dominate the page: INSUFFICIENT FARE Jamie's body is jackknifed against the locked turnstile bar in the mid-ground. The train doors stand open and waiting below. The whole book's thesis in two words.
 
 CAPTION (Jamie): The readout: Insufficient Fare.
 
@@ -3888,7 +3886,7 @@ PANEL 3
 
 A garbled conductor announcement over the car. Jamie barely registers it.
 
-SFX (PA): —do not knock on the conductor's booth—
+SFX: --do not knock on the conductor's booth--
 
 CAPTION (Jamie): When they go off-book, I assume we're doomed.
 
@@ -3907,7 +3905,7 @@ PAGE 123
 
 PANEL 1
 
-A hotel-room door. BRITTANY opens it — but won't meet his eye, says nothing, and turns to walk back inside. A LETTER trembles slightly in her hand. (This is Dean's goodbye letter to Brittany — the third letter, mailed in Chapter 10.)
+A hotel-room door. BRITTANY opens it -- but won't meet his eye, says nothing, and turns to walk back inside. A LETTER trembles slightly in her hand. (This is Dean's goodbye letter to Brittany -- the third letter, mailed in Chapter 10.)
 
 CAPTION (Jamie): How did Crystal know she was here?
 
@@ -3915,7 +3913,7 @@ PANEL 2
 
 Jamie panicking, blurting before he can stop himself.
 
-JAMIE: Brittany — let me explain. I didn't murder your brother. He wanted me to. He was gonna hurt people. I was backed into a corner—
+JAMIE: Brittany -- let me explain. I didn't murder your brother. He wanted me to. He was gonna hurt people. I was backed into a corner--
 
 PANEL 3
 
@@ -3923,19 +3921,19 @@ Brittany turns, thrown completely.
 
 BRITTANY: What the fuck are you talking about?
 
-JAMIE: That letter — from Dean—
+JAMIE: That letter -- from Dean--
 
 BRITTANY: Wait. How the fuck do you know this is a letter from Dean?
 
 PANEL 4
 
-Jamie takes the page from her hand. We glimpse it — a goodbye note. Simple, tender. Notably: NO MENTION of Jamie, the deal, or the staged shooting. Only a dying man's apology to his sister.
+Jamie takes the page from her hand. We glimpse it -- a goodbye note. Simple, tender. Notably: NO MENTION of Jamie, the deal, or the staged shooting. Only a dying man's apology to his sister.
 
 CAPTION (Jamie): It's a goodbye note.
 
 PANEL 5
 
-Jamie lifting his head from the letter. Brittany staring at him with a look without precedent. He tells her everything. Behind them, a small THREE-PANEL WORDLESS MONTAGE STRIP — the JG Melon's bar, the Glock in Dean's palm, the mailbox. Impressionistic, tight.
+Jamie lifting his head from the letter. Brittany staring at him with a look without precedent. He tells her everything. Behind them, a small THREE-PANEL WORDLESS MONTAGE STRIP -- the JG Melon's bar, the Glock in Dean's palm, the mailbox. Impressionistic, tight.
 
 CAPTION (Jamie): So I tell her.
 
@@ -3952,7 +3950,7 @@ PANEL 2
 
 Brittany, level.
 
-BRITTANY: And I'm going to give you the opportunity to explain that same exact thing — to anyone and everyone. Until all this is clear. Before I do.
+BRITTANY: And I'm going to give you the opportunity to explain that same exact thing -- to anyone and everyone. Until all this is clear. Before I do.
 
 PANEL 3
 
@@ -3966,11 +3964,11 @@ PANEL 4
 
 Jamie desperate. The cowardice and the longing spilling out together.
 
-JAMIE: Is there any way you can see how — or why — I did this?
+JAMIE: Is there any way you can see how -- or why -- I did this?
 
-BRITTANY: What — are you out of your mind?!
+BRITTANY: What -- are you out of your mind?!
 
-JAMIE: What about us? I can't have you hate me. I want to make this right between us—
+JAMIE: What about us? I can't have you hate me. I want to make this right between us--
 
 PANEL 5
 
@@ -3979,13 +3977,13 @@ Close on Brittany. Her face goes utterly cold. The kill-shot line. Letter this b
 BRITTANY: You can't always get what you want.
 
 
-CHAPTER 12 — "TAKE A SAD SONG"
+CHAPTER 12 -- "TAKE A SAD SONG"
 
 PAGE 125
 
 PANEL 1
 
-Jamie's apartment — total wreckage. Smashed wine bottle on the wall, vomit, devastation. Jamie surfacing from the couch in the ruins, hollowed out.
+Jamie's apartment -- total wreckage. Smashed wine bottle on the wall, vomit, devastation. Jamie surfacing from the couch in the ruins, hollowed out.
 
 CAPTION (Jamie): So this is rock bottom.
 
@@ -3997,13 +3995,13 @@ CAPTION (Jamie): I didn't hit rock bottom.
 
 PANEL 3
 
-Jamie surveying the wreckage — a strange, broken gratitude forming behind the ruin.
+Jamie surveying the wreckage -- a strange, broken gratitude forming behind the ruin.
 
 CAPTION (Jamie): I'm so disgusted with how selfish I've been.
 
 PANEL 4
 
-The gallows comedy. Jamie shoves aside dirty clothes and does exactly THREE jumping jacks — then stops, winded, ridiculous.
+The gallows comedy. Jamie shoves aside dirty clothes and does exactly THREE jumping jacks -- then stops, winded, ridiculous.
 
 CAPTION (Jamie): My immediate future: confessing a murder.
 
@@ -4018,7 +4016,7 @@ PAGE 126
 
 PANEL 1
 
-THE SCRATCHER — sub-street-level, quiet. AMERICAN BRENDAN behind the bar, adjusting the music. Dylan echoing low. He gives a fast wave as Jamie descends the steps.
+THE SCRATCHER -- sub-street-level, quiet. AMERICAN BRENDAN behind the bar, adjusting the music. Dylan echoing low. He gives a fast wave as Jamie descends the steps.
 
 CAPTION (Jamie): American Brendan.
 
@@ -4042,7 +4040,7 @@ CAPTION (Jamie): I'll confess.
 
 PANEL 4
 
-The prison fantasy — a small surreal inset: Jamie imagining himself in a prison cell, weights, books, a flame-cone between bars. Keep it tight and slightly cartoonish within the grimy palette.
+The prison fantasy -- a small surreal inset: Jamie imagining himself in a prison cell, weights, books, a flame-cone between bars. Keep it tight and slightly cartoonish within the grimy palette.
 
 CAPTION (Jamie): Fifteen years, I arbitrarily guess.
 
@@ -4057,7 +4055,7 @@ PAGE 127
 
 PANEL 1
 
-A tap on Jamie's shoulder. He turns — CRYSTAL, smug.
+A tap on Jamie's shoulder. He turns -- CRYSTAL, smug.
 
 CRYSTAL: Jamie.
 
@@ -4067,9 +4065,9 @@ CRYSTAL: I was going to say the same thing. It was mine and Dean's place too.
 
 PANEL 2
 
-A man steps up beside Crystal — DEREK. PARTED WAVY FLOP OF HAIR. A bandage across the nose, swelling subsided. This is the payoff of the cab-punch inset from Chapter 10, Page 97. Derek's hair must match that inset exactly. The reader and Jamie both clock it. Derek does not know.
+A man steps up beside Crystal -- DEREK. PARTED WAVY FLOP OF HAIR. A bandage across the nose, swelling subsided. This is the payoff of the cab-punch inset from Chapter 10, Page 97. Derek's hair must match that inset exactly. The reader and Jamie both clock it. Derek does not know.
 
-CRYSTAL: Jamie — this is my fiancé. Derek.
+CRYSTAL: Jamie -- this is my fiancé. Derek.
 
 PANEL 3
 
@@ -4085,7 +4083,7 @@ Two-shot, Jamie and Derek.
 
 JAMIE: So you guys are engaged. Huh.
 
-DEREK: I know it's tragic, the way it happened, but the heart wants—
+DEREK: I know it's tragic, the way it happened, but the heart wants--
 
 JAMIE: I got ya, pal. You don't need to finish that.
 
@@ -4104,13 +4102,13 @@ PAGE 128
 
 PANEL 1
 
-A TV over the bar — muted news. Police tape around a NJ mall exterior. Crystal narrating.
+A TV over the bar -- muted news. Police tape around a NJ mall exterior. Crystal narrating.
 
-CRYSTAL: A guy pulled a gun in a Jersey mall. Some bystander pulled his own gun and fired back. First guy didn't hit anyone — took off.
+CRYSTAL: A guy pulled a gun in a Jersey mall. Some bystander pulled his own gun and fired back. First guy didn't hit anyone -- took off.
 
 PANEL 2
 
-The gut-punch — restrained. The TV: a memorial of flowers, a small candle at the base of a railing or wall. The implication of a child, never shown graphically. Give this panel generous space. Let the image breathe.
+The gut-punch -- restrained. The TV: a memorial of flowers, a small candle at the base of a railing or wall. The implication of a child, never shown graphically. Give this panel generous space. Let the image breathe.
 
 CRYSTAL: The bystander "accidentally" shot and killed a little girl.
 
@@ -4118,7 +4116,7 @@ PANEL 3
 
 Crystal, still. The thesis of the entire book landing on Jamie's face. Jamie says NOTHING.
 
-CRYSTAL: They grabbed him. Unlicensed gun. He said — he was just trying to be like that hero in New York.
+CRYSTAL: They grabbed him. Unlicensed gun. He said -- he was just trying to be like that hero in New York.
 
 PANEL 4
 
@@ -4141,7 +4139,7 @@ PANEL 1
 
 Derek, walking it back.
 
-DEREK: Hey — we didn't mean to throw this on you. We assumed you'd have heard.
+DEREK: Hey -- we didn't mean to throw this on you. We assumed you'd have heard.
 
 JAMIE: No. I've been busy. So why'd you come over?
 
@@ -4149,15 +4147,15 @@ PANEL 2
 
 Derek, sincere.
 
-DEREK: I wanted to thank you. And — I know this sounds crazy — Crystal and I would love for you to come to our wedding.
+DEREK: I wanted to thank you. And -- I know this sounds crazy -- Crystal and I would love for you to come to our wedding.
 
 JAMIE: …Wedding?
 
 PANEL 3
 
-Derek's wedding speech. Letter this dialogue to deliberately echo the language of Dean's letter from Page 119 — same cadence, same phrases. The obscene afterlife of Dean's final words, coming out of the wrong mouth.
+Derek's wedding speech. Letter this dialogue to deliberately echo the language of Dean's letter from Page 119 -- same cadence, same phrases. The obscene afterlife of Dean's final words, coming out of the wrong mouth.
 
-DEREK: I know it's been so hard. But you've made something positive out of all this shit. And I feel like everyone can have a tremendous life — and grow from it.
+DEREK: I know it's been so hard. But you've made something positive out of all this shit. And I feel like everyone can have a tremendous life -- and grow from it.
 
 CAPTION (Jamie): Word for word. Dean's letter. Coming out of this asshole's mouth.
 
@@ -4167,7 +4165,7 @@ Jamie standing to leave. The world too much.
 
 JAMIE: Look. I gotta go.
 
-DEREK: Really, don't—
+DEREK: Really, don't--
 
 PANEL 5
 
@@ -4178,61 +4176,61 @@ JAMIE: Nah. I'll see you at the wedding.
 CAPTION (Jamie): It's too much. This has all become too much.
 
 
-PAGE 130 — FULL-PAGE SPLASH (WORDLESS)
+PAGE 130 -- FULL-PAGE SPLASH
 
 PANEL 1
 
-Jamie alone, walking out of the Scratcher and ascending the steps into the white rectangle of night street above. The same compositional framing as Dean leaving the Scratcher in Chapter 3, Page 29 — figure small, ascending, the city swallowing him. Jamie is small and final. The decision has been made. NO TEXT. NO CAPTIONS. NO DIALOGUE. NO SFX.
+Jamie alone, walking out of the Scratcher and ascending the steps into the white rectangle of night street above. The same compositional framing as Dean leaving the Scratcher in Chapter 3, Page 29 -- figure small, ascending, the city swallowing him. Jamie is small and final. The decision has been made. NO TEXT. NO CAPTIONS. NO DIALOGUE. NO SFX.
 
 
-CHAPTER 13 / CODA — "BRITTANY"
+CHAPTER 13 / CODA -- "BRITTANY"
 
 PAGE 131
 
 PANEL 1
 
-FLASHBACK — warmer palette than Jamie's or Dean's flashbacks; white border but warmer tones. Brittany's memory is tender even when painful. Young BRITTANY (11), bursting through the sliding doors of Lenox Hill ER, leading a crying young DEAN (6), his leg at a wrong angle. Pre-wound Dean — bright-eyed, trusting.
+FLASHBACK -- warmer palette than Jamie's or Dean's flashbacks; white border but warmer tones. Brittany's memory is tender even when painful. Young BRITTANY (11), bursting through the sliding doors of Lenox Hill ER, leading a crying young DEAN (6), his leg at a wrong angle. Pre-wound Dean -- bright-eyed, trusting.
 
-CAPTION (Brittany, teal box): I always loved hospitals.
+CAPTION (Brittany): I always loved hospitals.
 
 PANEL 2
 
-Flashback — earlier that day. Central Park playground, 72nd Street. The nanny KAY laying out lunch. Little Dean already scrambling up the climbing rocks, reckless and joyful.
+Flashback -- earlier that day. Central Park playground, 72nd Street. The nanny KAY laying out lunch. Little Dean already scrambling up the climbing rocks, reckless and joyful.
 
 CAPTION (Brittany): Our dad was supposed to take us.
 
 PANEL 3
 
-Flashback. Young Brittany hanging back, watching Dean climb. A complicated jealousy on a child's face — resentment, envy, something she can't name.
+Flashback. Young Brittany hanging back, watching Dean climb. A complicated jealousy on a child's face -- resentment, envy, something she can't name.
 
 CAPTION (Brittany): I resented how he attacked that rock.
 
 PANEL 4
 
-Flashback — the fall. Dean on the ground. Render with restraint — the horror on the faces, not the wound. Kay's face white with terror. Young Brittany arriving back to see what she caused.
+Flashback -- the fall. Dean on the ground. Render with restraint -- the horror on the faces, not the wound. Kay's face white with terror. Young Brittany arriving back to see what she caused.
 
 CAPTION (Brittany): Then he fell.
 
 PANEL 5
 
-Flashback — back in the ER. The controlled chaos around them. Young Brittany watching the staff move with purpose and calm. Something settling over her face — not peace exactly, but a vocation forming.
+Flashback -- back in the ER. The controlled chaos around them. Young Brittany watching the staff move with purpose and calm. Something settling over her face -- not peace exactly, but a vocation forming.
 
-CAPTION (Brittany): When we burst through those doors — our little world in turmoil — it wasn't long before it was restored.
+CAPTION (Brittany): When we burst through those doors -- our little world in turmoil -- it wasn't long before it was restored.
 
 
 PAGE 132
 
 PANEL 1
 
-PRESENT — Atlanta hospital locker room. Brittany, exhausted, struggling into her jeans after a double-double shift. Scrubs half-off. The toll of forty-eight hours on her face.
+PRESENT -- Atlanta hospital locker room. Brittany, exhausted, struggling into her jeans after a double-double shift. Scrubs half-off. The toll of forty-eight hours on her face.
 
 CAPTION (Brittany): Two double shifts.
 
 PANEL 2
 
-The door opens — BEV (RN, single mother of three, warm, a triple-espresso of a woman) enters. She is life itself — counterweight to what follows.
+The door opens -- BEV (RN, single mother of three, warm, a triple-espresso of a woman) enters. She is life itself -- counterweight to what follows.
 
-BEV: Hey — how you doing?
+BEV: Hey -- how you doing?
 
 BRITTANY: Coming off forty-eight straight. Exhausted.
 
@@ -4242,7 +4240,7 @@ PANEL 3
 
 Bev scrolling through phone photos of her kids. Brittany leaning in, genuinely softening.
 
-BEV: Just left Theresa's birthday. A dozen eight-year-olds — this place has nothing on it.
+BEV: Just left Theresa's birthday. A dozen eight-year-olds -- this place has nothing on it.
 
 BRITTANY: Theresa's eight already? Time stops for no one. Especially mothers.
 
@@ -4273,7 +4271,7 @@ CAPTION (Brittany): I texted a Hawks player I'd brushed off weeks ago.
 
 PANEL 2
 
-Brittany home. A glass of wine, opening her laptop. On screen — a trending banner.
+Brittany home. A glass of wine, opening her laptop. On screen -- a trending banner.
 
 INSERT TEXT (screen): #NewYorkHero
 
@@ -4289,20 +4287,20 @@ PANEL 4
 
 Close on Brittany's face. The words landing. Hold this panel.
 
-CAPTION (Brittany): Last night, Jamie Hartford — the man who stopped a would-be shooter at a popular New York restaurant — took his life. By jumping in front of the 4 train.
+CAPTION (Brittany): Last night, Jamie Hartford -- the man who stopped a would-be shooter at a popular New York restaurant -- took his life. By jumping in front of the 4 train.
 
 CAPTION (Brittany): The 4 train.
 
 
-PAGE 134 — FULL-PAGE SPLASH (Brittany's breakdown)
+PAGE 134 -- FULL-PAGE SPLASH
 
 PANEL 1
 
-BRITTANY breaking — alone in her home, the laptop glow on her face, finally crying. Fully. For the first time in the book. Not TV-tears — the real, ugly, total kind. The composed surgeon, the protector who smashed a bottle and feared nothing, undone. Around her, the empty calm of a house no one else lives in. The third face of her arc.
+BRITTANY breaking -- alone in her home, the laptop glow on her face, finally crying. Fully. For the first time in the book. Not TV-tears -- the real, ugly, total kind. The composed surgeon, the protector who smashed a bottle and feared nothing, undone. Around her, the empty calm of a house no one else lives in. The third face of her arc.
 
 CAPTION (Brittany): I cry for Jamie. But it's so much more.
 
-CAPTION (Brittany): I cry for my mother — and that I felt I had to be too strong to show it at the time.
+CAPTION (Brittany): I cry for my mother -- and that I felt I had to be too strong to show it at the time.
 
 CAPTION (Brittany): I cry for my asshole brother. Who I loved more than anything. And who probably didn't know it.
 
@@ -4313,7 +4311,7 @@ PAGE 135
 
 PANEL 1
 
-Time-cut. Brittany waking — the sun in the same position in the window, but it's a day later. Her face caked with dried tears.
+Time-cut. Brittany waking -- the sun in the same position in the window, but it's a day later. Her face caked with dried tears.
 
 CAPTION (Brittany): When I wake, the sun's in the same spot.
 
@@ -4325,24 +4323,24 @@ CAPTION (Brittany): There's plenty still to deal with.
 
 PANEL 3
 
-WORDLESS. The kitchen. Brittany reaching into the dishwasher for a CLEAN MUG — a small, ordinary, hopeful gesture of a normal day. Hold this image. Let the normalcy breathe for one beat.
+WORDLESS. The kitchen. Brittany reaching into the dishwasher for a CLEAN MUG -- a small, ordinary, hopeful gesture of a normal day. Hold this image. Let the normalcy breathe for one beat.
 
 PANEL 4
 
 Close on her phone lighting on the counter.
 
-INSERT TEXT (screen): MASS CASUALTY — ACTIVE SHOOTER — MULTIPLE INJURIES — ALL HANDS ON DECK
+INSERT TEXT (screen): MASS CASUALTY -- ACTIVE SHOOTER -- MULTIPLE INJURIES -- ALL HANDS ON DECK
 
 CAPTION (Brittany): A message from the hospital.
 
 
-PAGE 136 — FULL-PAGE SPLASH (FINAL IMAGE, near-wordless)
+PAGE 136 -- FULL-PAGE SPLASH
 
 PANEL 1
 
-The CLEAN MUG SHATTERS on the kitchen floor — caught mid-break, white ceramic fragments suspended in the air. The shards echo everything broken in this book: the Prologue's snow, the glass at Balthazar, Jamie's blood in the snow, Dean's world, all of it. BRITTANY is already in motion — already out the door, back into the tranquil chaos. The wheel turns again. There is no resolution. Only the next emergency. In the deep background, as a faint overlay barely legible — the final ghost of the turnstile readout: INSUFFICIENT FARE Subtle. A whisper. Present to the reader who looks. The closing of the thematic loop.
+The CLEAN MUG SHATTERS on the kitchen floor -- caught mid-break, white ceramic fragments suspended in the air. The shards echo everything broken in this book: the Prologue's snow, the glass at Balthazar, Jamie's blood in the snow, Dean's world, all of it. BRITTANY is already in motion -- already out the door, back into the tranquil chaos. The wheel turns again. There is no resolution. Only the next emergency. In the deep background, as a faint overlay barely legible -- the final ghost of the turnstile readout: INSUFFICIENT FARE Subtle. A whisper. Present to the reader who looks. The closing of the thematic loop.
 
-SFX (small, the only sound): krsh
+SFX: krsh
 
 CAPTION (Brittany): I drop the mug.
 
